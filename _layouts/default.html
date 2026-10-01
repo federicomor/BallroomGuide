@@ -43,7 +43,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}">
         <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 23c3-9 7-14 14-14-4 3-6 7-7 14" /></svg>
-        <span>Ballroom Guide</span>
+        <span>{{ site.title }}</span>
       </a>
       <nav class="nav" aria-label="Dances">
         {%- for group in site.data.dances %}
@@ -100,7 +100,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>Ballroom Guide is an open, community-maintained reference for International Style ballroom and latin dancing.</p>
+      <p>{{ site.title }} is an open, community-maintained reference for International Style ballroom and latin dancing.</p>
       <p>Spotted a mistake? <a href="https://github.com/{{ site.repository }}{% if page.path and in_guide %}/blob/main/{{ page.path }}{% endif %}">Suggest an edit on GitHub</a>.</p>
     </div>
   </footer>
