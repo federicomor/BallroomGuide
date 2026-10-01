@@ -1,7 +1,6 @@
-<header>Syncopated Separation (Gold)
-----------------------------
+# Syncopated Separation (Gold)
 
- </header>Commence in Closed or Contact Position
+Commence in Closed or Contact Position
 
  | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|
@@ -61,28 +60,24 @@
 
  | Gold | Any syllabus figure ended with feet together, depending on alignment |
 |---|---|
-
- <header>Endings to Syncopated Separation
---------------------------------
+## Endings to Syncopated Separation
 
 [Ending 1: 2-4 of Attack and Sur Place](#1)  
  [Ending 2: Syncopated Chasse to R](#2)  
  [Ending 3: Drag](#3)
 
- </header> <header><a id="1">Ending 1: 2-4 of Attack and Sur Place</a>
----------------------------------------------------
+## <a id="1">Ending 1: 2-4 of Attack and Sur Place</a>
 
- </header> | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
+ | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|
 | 1 | LF fwd in CBMP | Facing DW | Commence to turn L | HF | Commence PP Shape | 1 |
 | 2 | RF to side | Facing LOD or DC | 1/8 or 1/4 to L between 1&amp;2 | B or BF | Achieve PP Shape | 2 |
 | 3 | Close LF to RF | " | No turn | B or BF | Maintain PP Shape or return to normal position on 3&amp;4 | 3 |
 | 4 | RF [Sur Place](sur_place.md) | " | " | B or BF |  | 4 |
 
- <header><a id="2">Ending 2: Syncopated Chasse to R</a>
-----------------------------------------------
+## <a id="2">Ending 2: Syncopated Chasse to R</a>
 
- </header> | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
+ | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|
 | 1 | LF fwd in CBMP | Facing DW | Commence to turn L | HF | Commence PP Shape | 1 |
 | 2 | RF to side | Facing LOD or DC | 1/8 or 1/4 to L between 1&amp;2 | B or BF | Achieve PP Shape | 2 |
@@ -90,10 +85,9 @@
 | 4 | RF to side | " | " | B or BF | " | 3 |
 | 5 | Close LF to RF | " | " | B or BF | Maintain PP Shape or return to normal hold | 4 |
 
- <header><a id="3">Ending 3: Drag</a>
-----------------------------
+## <a id="3">Ending 3: Drag</a>
 
- </header> | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
+ | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|
 | 1 | LF fwd in CBMP | Facing DW | Commence to turn L | HF | Commence PP Shape | 1 |
 | 2 | Flexing L knee, RF to side, wide step, R knee flexed | Facing LOD or DC | 1/8 or 1/4 to L between 1&amp;2 | BF | Achieve PP Shape | 2 |

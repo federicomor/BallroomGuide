@@ -1,7 +1,6 @@
-<header>Continuous Hip Twist (Gold)
----------------------------
+# Continuous Hip Twist (Gold)
 
- </header>Commence in Closed Position with Closed Hold, toward partner's R side
+Commence in Closed Position with Closed Hold, toward partner's R side
 
 ### Man
 
@@ -32,7 +31,7 @@
  | **Commenced in Closed Position toward Partner's R Side** | **As described in the charts above** |
 |---|---|
 | Bronze | [Alemana](alemana.md); [Natural Top](natural_top.md); [Opening Out to R and L](opening_out_LR.md) |
-| Silver | [Rope Spinning](rope_spinning) |
+| Silver | [Rope Spinning](rope_spinning.md) |
 | Gold | [Three Threes](three_threes.md); [Three Alemanas](three_alemanas.md); [Continuous Hip Twist](continuous_hip_twist.md) |
 |  |  |
 | **Commenced in Shadow Position** | **Lady omits the Fwd Walk Turning before step 1** |

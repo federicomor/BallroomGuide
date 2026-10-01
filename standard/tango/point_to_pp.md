@@ -1,7 +1,6 @@
-<header>Point to Promenade Position (PreBronze)
----------------------------------------
+# Point to Promenade Position (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

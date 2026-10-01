@@ -1,7 +1,6 @@
-<header>Natural Turn (Bronze)
----------------------
+# Natural Turn (Bronze)
 
- </header>### Man
+### Man
 
 Commence facing DC
 

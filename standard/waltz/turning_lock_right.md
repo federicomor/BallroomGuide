@@ -1,7 +1,6 @@
-<header>Turning Lock to Right (Gold)
-----------------------------
+# Turning Lock to Right (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing LOD
 

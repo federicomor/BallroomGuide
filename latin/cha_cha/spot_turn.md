@@ -1,13 +1,12 @@
-<header>Spot Turn (PreBronze)
----------------------
+# Spot Turn (PreBronze)
 
 [Spot Turn to Left](#left)  
  [Spot Turn to Right](#right)
+## <a id="left">Spot Turn to Left
 
- </header> <header> <a id="left">Spot Turn to Left
------------------
+</a>
 
-</a> </header>Commence in Open PP, with L to R hand hold, R to L hand hold, or without hold
+Commence in Open PP, with L to R hand hold, R to L hand hold, or without hold
 
 ### Man
 
@@ -59,10 +58,11 @@
 | **Ended in LSP** |
 | Bronze | [Three Cha Chas in LSP](three_cha_chas_in_RSP_LSP.md) |
 
- <header> <a id="right">Spot Turn to Right
-------------------
+## <a id="right">Spot Turn to Right
 
-</a> </header>Commence in Open CPP, with L to R hand hold, R to L hand hold, or without hold
+</a>
+
+Commence in Open CPP, with L to R hand hold, R to L hand hold, or without hold
 
 ### Man
 

@@ -1,7 +1,6 @@
-<header>Running Right Turn (Silver)
----------------------------
+# Running Right Turn (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

@@ -1,7 +1,6 @@
-<header>Hesitation Change (Bronze)
---------------------------
+# Hesitation Change (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

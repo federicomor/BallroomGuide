@@ -1,7 +1,6 @@
-<header>Simple Spin (Silver)
---------------------
+# Simple Spin (Silver)
 
- </header>Commence in Open Position with L to R Hand Hold
+Commence in Open Position with L to R Hand Hold
 
 ### Man
 

@@ -1,7 +1,6 @@
-<header>Open Natural Turn (Silver)
---------------------------
+# Open Natural Turn (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing Wall, body facing DW against LOD
 

@@ -1,7 +1,6 @@
-<header>Closed Impetus (Bronze)
------------------------
+# Closed Impetus (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing LOD
 

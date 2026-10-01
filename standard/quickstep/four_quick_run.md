@@ -1,7 +1,6 @@
-<header>Four Quick Run (Silver)
------------------------
+# Four Quick Run (Silver)
 
- </header>Commence in Closed Position, facing DW
+Commence in Closed Position, facing DW
 
  | **Step<span style="color:white">\_</span>\#** | **Steps** | **Turn** | **Alignment** | **Moving** |
 |---|---|---|---|---|

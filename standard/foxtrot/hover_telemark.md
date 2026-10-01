@@ -1,7 +1,6 @@
-<header>Hover Telemark (Silver)
------------------------
+# Hover Telemark (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

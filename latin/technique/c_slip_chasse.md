@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Slip Chasse (Silver)
 
- <header>Slip Chasse (Silver)
---------------------
-
- </header> |  |  | Count |
+ |  |  | Count |
 |---|---|---|
 | 1 | LF back, split weight, toe turned out. Hips rotate slightly to left | 4 |
 | 2 | Draw RF back about 8cm (3 inches). Right knee slightly flexed | &amp; |

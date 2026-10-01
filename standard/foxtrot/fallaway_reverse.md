@@ -1,7 +1,6 @@
-<header>Fallaway Reverse &amp; Slip Pivot (Gold)
-----------------------------------------
+# Fallaway Reverse &amp; Slip Pivot (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

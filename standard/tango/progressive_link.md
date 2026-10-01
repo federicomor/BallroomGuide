@@ -1,7 +1,6 @@
-<header>Progressive Link (PreBronze)
-----------------------------
+# Progressive Link (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

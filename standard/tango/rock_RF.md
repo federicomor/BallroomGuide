@@ -1,7 +1,6 @@
-<header>Right Foot Rock (Bronze)
-------------------------
+# Right Foot Rock (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing DC
 

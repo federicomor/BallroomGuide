@@ -1,7 +1,6 @@
-<header>Windmill (Silver)
------------------
+# Windmill (Silver)
 
- </header>Commence in Open Position with Double Hand Hold
+Commence in Open Position with Double Hand Hold
 
 ### Man
 

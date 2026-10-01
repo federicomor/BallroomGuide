@@ -1,7 +1,6 @@
-<header>Samba Locks (Gold)
-------------------
+# Samba Locks (Gold)
 
- </header>### Man
+### Man
 
 Commence in Open CPP with L to R Hand Hold, Facing DC  
  This figure does not use Bounce Action

@@ -1,7 +1,6 @@
-<header>Progressive Chasse (PreBronze)
-------------------------------
+# Progressive Chasse (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing DC
 

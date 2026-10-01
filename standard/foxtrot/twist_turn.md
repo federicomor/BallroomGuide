@@ -1,7 +1,6 @@
-<header>Natural Twist Turn (Gold)
--------------------------
+# Natural Twist Turn (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

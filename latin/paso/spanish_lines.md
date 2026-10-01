@@ -1,13 +1,10 @@
-<header>Spanish Lines (Silver)
-----------------------
+# Spanish Lines (Silver)
 
 [Spanish Line in Inverted Counter Promenade Position (Silver)](#cpp)  
  [Spanish Line in Inverted Promenade Position (Silver)](#pp)
+## <a id="cpp">Spanish Line in Inverted Counter Promenade Position (Silver)</a>
 
- </header> <header><a id="cpp">Spanish Line in Inverted Counter Promenade Position (Silver)</a>
-----------------------------------------------------------------------------
-
- </header>Commence in Promenade or Open Promenade Position. L to R hand hold
+Commence in Promenade or Open Promenade Position. L to R hand hold
 
  | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|
@@ -48,10 +45,9 @@
  | Silver | Spanish Line in Inverted PP - Flamenco Taps in Inverted CPP |
 |---|---|
 
- <header><a id="pp">Spanish Line in Inverted Promenade Position (Silver)</a>
--------------------------------------------------------------------
+## <a id="pp">Spanish Line in Inverted Promenade Position (Silver)</a>
 
- </header>Commence in Inverted Counter Promenade Position. No hold
+Commence in Inverted Counter Promenade Position. No hold
 
  | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|

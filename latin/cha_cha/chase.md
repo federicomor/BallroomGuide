@@ -1,7 +1,6 @@
-<header>Chase (Silver)
---------------
+# Chase (Silver)
 
- </header>Commence in Open Position, without hold
+Commence in Open Position, without hold
 
 ### Man
 

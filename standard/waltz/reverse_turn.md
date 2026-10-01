@@ -1,7 +1,6 @@
-<header>Reverse Turn (PreBronze)
-------------------------
+# Reverse Turn (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

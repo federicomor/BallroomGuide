@@ -1,7 +1,6 @@
-<header>Travelling Bota Fogos Back (Bronze)
------------------------------------
+# Travelling Bota Fogos Back (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Backing LOD  
  This figure uses Bounce Action

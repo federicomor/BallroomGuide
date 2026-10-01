@@ -1,7 +1,6 @@
-<header>Natural Turn (PreBronze)
-------------------------
+# Natural Turn (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

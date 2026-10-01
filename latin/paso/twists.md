@@ -1,7 +1,6 @@
-<header>The Twists (Gold)
------------------
+# The Twists (Gold)
 
- </header>Commence in Closed or Contact Position
+Commence in Closed or Contact Position
 
  | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|

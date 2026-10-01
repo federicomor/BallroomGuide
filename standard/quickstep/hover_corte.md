@@ -1,7 +1,6 @@
-<header>Hover Corte (Gold)
-------------------
+# Hover Corte (Gold)
 
- </header>Commence in Closed Position, backing LOD
+Commence in Closed Position, backing LOD
 
  | **Step<span style="color:white">\_</span>\#** | **Steps** | **Turn** | **Alignment** | **Moving** |
 |---|---|---|---|---|

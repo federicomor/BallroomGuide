@@ -1,7 +1,6 @@
-<header>Rock Turn (PreBronze)
----------------------
+# Rock Turn (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

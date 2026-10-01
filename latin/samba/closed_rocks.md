@@ -1,7 +1,6 @@
-<header>Closed Rocks (Bronze)
----------------------
+# Closed Rocks (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing LOD  
  This figure does not use Bounce Action

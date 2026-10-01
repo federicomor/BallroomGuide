@@ -1,10 +1,9 @@
-<header>Maypole (Silver)
-----------------
+# Maypole (Silver)
 
 [Maypole Turning to Left](#left)  
  [Maypole Turning to Right](#right)
 
- </header><a id="left">Maypole Turning to Left</a>
+<a id="left">Maypole Turning to Left</a>
 ----------------------------------------
 
 ### Man

@@ -1,7 +1,6 @@
-<header>Syncopated Chasse to Right (Silver)
------------------------------------
+# Syncopated Chasse to Right (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, facing Wall
 
@@ -72,28 +71,28 @@ Commence in Closed Position with Closed Hold, backing Wall
 
  | **Ended Facing Centre** |  |
 |---|---|
-| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic_backward.md); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Deplacement](attack.md); [Ecart](ecart.md); [Separation](separation.md) |
+| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic.md#back); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Deplacement](attack.md); [Ecart](ecart.md); [Separation](separation.md) |
 | Bronze | [Open Telemark](open_telemark.md) |
 | Silver | [Banderillas](banderillas.md); [Fallaway Reverse Turn](fallaway_reverse.md); [Coup de Pique](coup_de_pique.md) method 1 or 2 |
 | Gold | [Chasse Cape](chasse_cape.md) |
 |  |  |
 | **Ended Facing DC** |  |
-| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic_backward.md); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Deplacement](attack.md); [Ecart](ecart.md); [Separation](separation.md) |
+| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic.md#back); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Deplacement](attack.md); [Ecart](ecart.md); [Separation](separation.md) |
 | Bronze | [Open Telemark](open_telemark.md) |
 | Silver | [Banderillas](banderillas.md); [Fallaway Reverse Turn](fallaway_reverse.md); [Coup de Pique](coup_de_pique.md) method 1 or 2 |
 | Gold | [Chasse Cape](chasse_cape.md) |
 |  |  |
 | **Ended Facing LOD** |  |
-| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic_backward.md); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Deplacement](attack.md); [Promenade Link](promenade_link_close.md); [Ecart](ecart.md); [Separation](separation.md) |
+| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic.md#back); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Deplacement](attack.md); [Promenade Link](promenade_link_close.md); [Ecart](ecart.md); [Separation](separation.md) |
 | Bronze | [Open Telemark](open_telemark.md) |
 | Silver | [Banderillas](banderillas.md); [Fallaway Reverse Turn](fallaway_reverse.md); [Coup de Pique](coup_de_pique.md) method 1 or 2 |
 | Gold | [Syncopated Separation](syncopated_separation.md) |
 |  |  |
 | **Ended Facing DW** |  |
-| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic_backward.md); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Deplacement](attack.md); [Promenade Link](promenade_link_close.md); [Ecart](ecart.md); [Separation](separation.md) |
+| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic.md#back); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Deplacement](attack.md); [Promenade Link](promenade_link_close.md); [Ecart](ecart.md); [Separation](separation.md) |
 | Bronze | [Open Telemark](open_telemark.md) |
 | Silver | [Banderillas](banderillas.md); [Fallaway Reverse Turn](fallaway_reverse.md); [Coup de Pique](coup_de_pique.md) method 1 or 2 |
 |  |  |
 | **Ended Facing DC against LOD** |  |
-| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic_backward.md); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Deplacement](attack.md); [Separation](separation.md) |
+| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic.md#back); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Deplacement](attack.md); [Separation](separation.md) |
 | Silver | [Banderillas](banderillas.md); [Coup de Pique](coup_de_pique.md) method 1 or 2 |

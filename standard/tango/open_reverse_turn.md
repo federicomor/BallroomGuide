@@ -1,7 +1,6 @@
-<header>Open Reverse Turn (PreBronze)
------------------------------
+# Open Reverse Turn (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

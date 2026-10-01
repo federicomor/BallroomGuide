@@ -1,7 +1,6 @@
-<header>Opening Out from Reverse Top (Silver)
--------------------------------------
+# Opening Out from Reverse Top (Silver)
 
- </header>Commence in Contact Position with Closed Hold, having danced steps 1-6 of [Reverse Top](reverse_top.md)
+Commence in Contact Position with Closed Hold, having danced steps 1-6 of [Reverse Top](reverse_top.md)
 
 ### Man
 

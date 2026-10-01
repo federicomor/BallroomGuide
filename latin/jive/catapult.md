@@ -1,7 +1,6 @@
-<header>Catapult (Gold)
----------------
+# Catapult (Gold)
 
- </header>Commence in Open Position with R to R Hand Hold
+Commence in Open Position with R to R Hand Hold
 
 ### Man
 

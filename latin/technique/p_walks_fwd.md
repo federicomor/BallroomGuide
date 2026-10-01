@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Walks Forward
 
- <header>Walks Forward
--------------
-
- </header> | 1 | With correct posture, commence for example with feet together, weight on left foot |
+ | 1 | With correct posture, commence for example with feet together, weight on left foot |
 |---|---|
 | 2 | Maintaining the posture throughout, commence to move the body weight forward |
 | 3 | Move RF forward, first on ball of foot, then releasing floor contact to arrive on the heel, immediately lowering to the flat of foot at the extent of the stride |

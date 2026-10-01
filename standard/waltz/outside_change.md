@@ -1,7 +1,6 @@
-<header>Outside Change (Bronze)
------------------------
+# Outside Change (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing DC
 

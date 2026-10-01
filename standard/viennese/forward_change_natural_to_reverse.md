@@ -1,7 +1,6 @@
-<header>Forward Change Natural to Reverse (Bronze)
-------------------------------------------
+# Forward Change Natural to Reverse (Bronze)
 
- </header>### Man
+### Man
 
 Commence facing DC
 

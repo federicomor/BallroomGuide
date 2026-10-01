@@ -1,7 +1,6 @@
-<header>Natural Telemark (Silver)
--------------------------
+# Natural Telemark (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

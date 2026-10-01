@@ -1,7 +1,6 @@
-<header>Opening Out from Reverse Top (Silver)
--------------------------------------
+# Opening Out from Reverse Top (Silver)
 
- </header>Commence in Contact Position
+Commence in Contact Position
 
 ### Man
 

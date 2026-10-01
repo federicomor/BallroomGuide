@@ -1,7 +1,6 @@
-<header>Natural Top (Bronze)
---------------------
+# Natural Top (Bronze)
 
- </header>Commence in Closed Position, the Man having taken the last step of the preceding figure to the side and turning slightly to the Right, and the Lady having taken the last step of the preceding figure forward between his feet
+Commence in Closed Position, the Man having taken the last step of the preceding figure to the side and turning slightly to the Right, and the Lady having taken the last step of the preceding figure forward between his feet
 
 ### Man
 
@@ -54,7 +53,7 @@
 | Gold | [Continuous Hip Twist](continuous_hip_twist.md); [Circular Hip Twist](circular_hip_twist.md) |
 |  |  |
 | **Ended to Side in Closed Position** | **Man and Lady take step 9 to side without turn** |
-| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic); [Alternative Basic](alternative_basic); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic.md); [Alternative Basic](alternative_basic.md); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Fan](fan.md) |
 | Silver | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md) |
 |  |  |

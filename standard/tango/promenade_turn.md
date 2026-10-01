@@ -1,7 +1,6 @@
-<header>Natural Promenade Turn (Bronze)
--------------------------------
+# Natural Promenade Turn (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 

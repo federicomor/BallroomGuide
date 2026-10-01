@@ -1,7 +1,6 @@
-<header>Change of Places Left to Right (PreBronze)
-------------------------------------------
+# Change of Places Left to Right (PreBronze)
 
- </header>Commence in Open Position with L to R Hand Hold
+Commence in Open Position with L to R Hand Hold
 
 ### Man
 

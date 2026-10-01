@@ -1,7 +1,6 @@
-<header>Tipsy to Left (Gold)
---------------------
+# Tipsy to Left (Gold)
 
- </header>Commence in Closed Position, facing DW
+Commence in Closed Position, facing DW
 
  | **Step<span style="color:white">\_</span>\#** | **Steps** | **Turn** | **Alignment** | **Moving** |
 |---|---|---|---|---|

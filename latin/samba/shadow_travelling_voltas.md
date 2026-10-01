@@ -1,10 +1,9 @@
-<header>Shadow Travelling Voltas (Bronze)
----------------------------------
+# Shadow Travelling Voltas (Bronze)
 
 [LF Shadow Travelling Volta](#LF)  
  [RF Shadow Travelling Volta](#RF)
 
- </header><a id="LF">Left Foot Shadow Travelling Volta</a>
+<a id="LF">Left Foot Shadow Travelling Volta</a>
 ------------------------------------------------
 
 ### Man

@@ -1,7 +1,6 @@
-<header>Alemana (Bronze)
-----------------
+# Alemana (Bronze)
 
- </header>Commence in Fan Position
+Commence in Fan Position
 
 ### Man
 

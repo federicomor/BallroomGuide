@@ -2,7 +2,7 @@ International Paso Doble Syllabus
 ---------------------------------
 
   
- | Figures ------- | Variations ---------- |
+ | Figures | Variations |
 |---|---|
 |  |
 | ### PreBronze |  |

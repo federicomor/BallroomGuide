@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Cha Cha/Rumba Pressed Backward Walk
 
- <header>Cha Cha/Rumba Pressed Backward Walk
------------------------------------
-
- </header>The Man will dance a Pressed Backward Walk, for example, with the RF in a [Natural Top](../rumba/natural_top.md). It is also possible to react to the Lady's Pressed Forward Walk outside Partner.
+The Man will dance a Pressed Backward Walk, for example, with the RF in a [Natural Top](../rumba/natural_top.md). It is also possible to react to the Lady's Pressed Forward Walk outside Partner.
 
  | 1 | Commence with weight on LF as a side step or any other foot position with weight centred | 4 1 &amp; |
 |---|---|---|

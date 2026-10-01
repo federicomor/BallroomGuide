@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Runaway Chasse (Gold)
 
- <header>Runaway Chasse (Gold)
----------------------
-
- </header>Commence with LF crossed in front of RF, having danced a [Spiral Turn](../cha_cha/spiral.md) to left (7/8 turn) on step 7 of preceding figure
+Commence with LF crossed in front of RF, having danced a [Spiral Turn](../cha_cha/spiral.md) to left (7/8 turn) on step 7 of preceding figure
 
  |  |  | Count |
 |---|---|---|

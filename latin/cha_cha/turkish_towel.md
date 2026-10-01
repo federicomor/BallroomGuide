@@ -1,7 +1,6 @@
-<header>Turkish Towel (Gold)
---------------------
+# Turkish Towel (Gold)
 
- </header>Commence in Open Position with R to R hand hold
+Commence in Open Position with R to R hand hold
 
 ### Man
 

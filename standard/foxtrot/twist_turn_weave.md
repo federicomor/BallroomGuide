@@ -1,7 +1,6 @@
-<header>Natural Twist Turn with Weave Ending (Gold)
--------------------------------------------
+# Natural Twist Turn with Weave Ending (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

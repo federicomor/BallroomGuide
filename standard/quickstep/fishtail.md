@@ -1,7 +1,6 @@
-<header>Fishtail (Silver)
------------------
+# Fishtail (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Compact Chasse
 
- <header>Compact Chasse
---------------
-
- </header> | **Step<span style="color:white">\_</span>\#** | **Count** | **Steps** | **Technique** | **Footwork** |
+ | **Step<span style="color:white">\_</span>\#** | **Count** | **Steps** | **Technique** | **Footwork** |
 |---|---|---|---|---|
 | 1 | 4 | Close LF to RF |  | BF |
 | 2 | &amp; | Transfer weight to RF |  | BF |

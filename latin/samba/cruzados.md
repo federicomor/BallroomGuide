@@ -1,10 +1,9 @@
-<header>Cruzados Walks and Locks (Gold)
--------------------------------
+# Cruzados Walks and Locks (Gold)
 
 [LF Cruzados Walks and Locks](#lf)  
  [RF Cruzados Walks and Locks](#rf)
 
- </header><a id="lf">LF Cruzados Walk</a>s and Locks
+<a id="lf">LF Cruzados Walk</a>s and Locks
 ------------------------------------------
 
 ### Man
@@ -101,7 +100,7 @@ Commence in Shadow Position, Facing LOD
 | Silver | [RF Shadow Circular Volta](shadow_circ_voltas.md) |
 | Gold | [RF Cruzados Walks &amp; Locks](cruzados.md) |
 
-<a id="lf0">RF Cruzados Walk</a>s and Locks
+<a id="rf">RF Cruzados Walk</a>s and Locks
 -------------------------------------------
 
 ### Man

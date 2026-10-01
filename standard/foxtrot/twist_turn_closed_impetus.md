@@ -1,7 +1,6 @@
-<header>Natural Twist Turn with Closed Impetus &amp; Feather Finish Ending (Gold)
--------------------------------------------------------------------------
+# Natural Twist Turn with Closed Impetus &amp; Feather Finish Ending (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

@@ -1,7 +1,6 @@
-<header>Promenade and Counter Promenade (Bronze)
-----------------------------------------
+# Promenade and Counter Promenade (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, facing Wall
 
@@ -61,7 +60,7 @@ Commence in Closed Position with Closed Hold, backing Wall
 
  | **Commenced Facing Wall** |  |
 |---|---|
-| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic_backward.md); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Promenade Link](promenade_link_close.md); [Separation](separation.md); [Separation with Caping Walk Ending](separation.md) |
+| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic.md#back); [Chasse to R](chasse_to_right.md); [Chasse to L](chasse_to_left.md); [Drag](drag.md); [Promenade Link](promenade_link_close.md); [Separation](separation.md); [Separation with Caping Walk Ending](separation.md) |
 | Bronze | [Separation with Fallaway Ending](separation.md); [Attack](attack.md); [Huit](huit.md); [Grand Cricle](grand_circle.md) |
 | Silver | [Banderillas](banderillas.md); [Twist Turn](twist_turn.md) (at a corner); [Coup de Pique](coup_de_pique.md) method 1 or 3 |
 
@@ -71,7 +70,7 @@ Commence in Closed Position with Closed Hold, backing Wall
 
  | **Ready to Move LOD** |  |
 |---|---|
-| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic_backward.md); [Chasse to L](chasse_to_left.md); [Ecart](ecart.md) |
+| PreBronze | [Sur Place](sur_place.md); [Basic Forward](basic.md); [Basic Backward](basic.md#back); [Chasse to L](chasse_to_left.md); [Ecart](ecart.md) |
 | Bronze | [Promenade and Counter Promenade](promenade_counter.md); [Open Telemark](open_telemark.md) |
 | Gold | [Travelling Spins from PP](spins_promenade.md); [Travelling Spins from CPP](spins_counter_promenade.md) |
 

@@ -1,13 +1,10 @@
-<header>Back Rocks (Silver)
--------------------
+# Back Rocks (Silver)
 
 [RF Back Rock](#RF)  
  [LF Back Rock](#LF)
+## <a id="RF">RF Back Rock</a>
 
- </header> <header><a id="RF">RF Back Rock</a>
----------------------------
-
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Backing DW  
  This figure does not use Bounce Action
@@ -65,10 +62,9 @@ Commence in Closed Position with Closed Hold, Facing DW
 | Silver | [LF Plait](plait.md) |
 | Gold | 4-6 [Natural Roll](natural_roll.md) |
 
- <header><a id="LF">LF Back Rock</a>
----------------------------
+## <a id="LF">LF Back Rock</a>
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Backing DC  
  This figure does not use Bounce Action

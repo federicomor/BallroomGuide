@@ -1,7 +1,6 @@
-<header>Overturned Fallaway Throwaway (Gold)
-------------------------------------
+# Overturned Fallaway Throwaway (Gold)
 
- </header>Commence in Closed Position with Closed Hold
+Commence in Closed Position with Closed Hold
 
 ### Man
 

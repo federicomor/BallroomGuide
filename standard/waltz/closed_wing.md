@@ -1,7 +1,6 @@
-<header>Closed Wing (Gold)
-------------------
+# Closed Wing (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing LOD
 

@@ -1,15 +1,12 @@
-<header>Side Steps (PreBronze)
-----------------------
+# Side Steps (PreBronze)
 
 [Side Step to Left commenced with LF](#ssllf)  
  [Side Step to Left commenced with RF](#sslrf)  
  [Side Step to Right commenced with LF](#ssrlf)  
  [Side Step to Right commenced with RF](#ssrrf)
+## <a id="ssllf">Side Step to Left commenced with LF</a>
 
- </header> <header><a id="ssllf">Side Step to Left commenced with LF</a>
------------------------------------------------------
-
- </header>Commence in Closed Position
+Commence in Closed Position
 
 ### Man
 
@@ -58,10 +55,9 @@
 | **Turning 1/8 to L** | **Man and Lady turn 1/8 to L over steps 3-5. Man ends with LF in front (Latin Cross). Lady ends with RF back &amp; slightly to side** |
 | Silver | [Reverse Top](reverse_top.md) |
 
- <header><a id="sslrf">Side Step to Left commenced with RF</a>
------------------------------------------------------
+## <a id="sslrf">Side Step to Left commenced with RF</a>
 
- </header>Commence in Closed Position
+Commence in Closed Position
 
 ### Man
 
@@ -99,10 +95,9 @@
 | Bronze | [Fan](fan.md) |
 | Silver | [Cross Basic](cross_basic.md); [LF Cuban Break](cuban_breaks.md); [Split Cuban Break commenced with LF](cuban_breaks.md#split) |
 
- <header><a id="ssrlf">Side Step to Right commenced with LF</a>
-------------------------------------------------------
+## <a id="ssrlf">Side Step to Right commenced with LF</a>
 
- </header>Commence in Closed Position
+Commence in Closed Position
 
 ### Man
 
@@ -141,10 +136,9 @@
 | Bronze | [Fan](fan.md) (from step 6); [Open Hip Twist](open_hip.md) (from step 6) |
 | Silver | [Aida](aida.md); [Cross Basic](cross_basic.md) (from step 6) |
 
- <header><a id="ssrrf">Side Step to Right commenced with RF</a>
-------------------------------------------------------
+## <a id="ssrrf">Side Step to Right commenced with RF</a>
 
- </header>Commence in Closed Position
+Commence in Closed Position
 
 ### Man
 

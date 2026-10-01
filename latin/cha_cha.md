@@ -2,7 +2,7 @@ International Cha Cha Syllabus
 ------------------------------
 
   
- | Figures ------- | Variations ---------- |
+ | Figures | Variations |
 |---|---|
 |  |
 | ### PreBronze |  |

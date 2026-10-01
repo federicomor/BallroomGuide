@@ -1,7 +1,6 @@
-<header>Curl
-----
+# Curl
 
- </header>Commence in Open Position with L to R Hand Hold
+Commence in Open Position with L to R Hand Hold
 
 ### Man
 
@@ -37,8 +36,8 @@
 |---|---|
 | PreBronze | [Open Basic](open_basic.md); [Progressive Walks Forward](progressive_walks.md); [RF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Hockey Stick](hockey_stick.md); [Closed Hip Twist](closed_hip.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl) |
-| Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
+| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl.md) |
+| Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks.md); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
 |  |  |
 | **Preceding Step 3** | **Commence the Curl from step 3** |
 | PreBronze | 1-5 [Progressive Walks Back](progressive_walks.md) |
@@ -57,7 +56,7 @@
 | **Ended in Open Position** | **Man turns 1/4 to L between steps 5-6 and steps RF fwd on 6** |
 | PreBronze | [Open Basic](open_basic.md); [Progressive Walks Forward](progressive_walks.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md) |
 | Bronze | [Alemana](alemana.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Curl](curl) |
+| Silver | [Open Hip Twist](open_hip.md); [Curl](curl.md) |
 | Gold | [Three Alemanas](three_alemanas.md); [Three Threes](three_threes.md) |
 |  |  |
 | **Ended in Open CPP** | **Man and Lady turn an additional 1/8 to L between steps 5-6, stepping diag fwd on step 6** |

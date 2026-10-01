@@ -1,7 +1,6 @@
-<header>Fallaway Throwaway (PreBronze)
-------------------------------
+# Fallaway Throwaway (PreBronze)
 
- </header>Commence in Closed Position with Closed Hold
+Commence in Closed Position with Closed Hold
 
 ### Man
 

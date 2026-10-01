@@ -1,7 +1,6 @@
-<header>Back Change Natural to Reverse (Bronze)
----------------------------------------
+# Back Change Natural to Reverse (Bronze)
 
- </header>### Man
+### Man
 
 Commence backing DC
 

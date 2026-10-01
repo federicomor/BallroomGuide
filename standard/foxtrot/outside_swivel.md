@@ -1,7 +1,6 @@
-<header>Outside Swivel
---------------
+# Outside Swivel
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing DW
 

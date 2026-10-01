@@ -1,7 +1,6 @@
-<header>Wing (Silver)
--------------
+# Wing (Silver)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 

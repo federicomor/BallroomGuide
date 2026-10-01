@@ -1,7 +1,6 @@
-<header>Open Rocks (Silver)
--------------------
+# Open Rocks (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing LOD  
  This figure does not use Bounce Action

@@ -1,7 +1,6 @@
-<header>Natural Top (Bronze)
---------------------
+# Natural Top (Bronze)
 
- </header>Commence in Closed Position, the Man having taken the last step of the preceding figure to the side and turning slightly to the Right, and the Lady having taken the last step of the preceding figure forward between his feet
+Commence in Closed Position, the Man having taken the last step of the preceding figure to the side and turning slightly to the Right, and the Lady having taken the last step of the preceding figure forward between his feet
 
 ### Man
 

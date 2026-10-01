@@ -1,11 +1,10 @@
-<header>Chase (Gold)
-------------
+# Chase (Gold)
 
 [Ending 1: Chasse, Whisk, and Promenade Link](#1)  
  [Ending 2: Chasse, Whisk, and Point to PP](#2)  
  [Ending 3: Chasse and Progressive Link](#3)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 
@@ -94,11 +93,9 @@ Commence in Promenade Position, feet facing DC, body facing Centre
 | Bronze | [Open Promenade](open_promenade.md); [Natural Twist Turn](twist_turn.md); [Natural Promenade Turn](promenade_turn.md) |
 | Silver | [Promenade Link](promenade_link.md); [Back Open Promenade](back_open_promenade.md); [Fallaway Promenade](fallaway_promenade.md) |
 | Gold | [The Chase](chase.md) |
+## <a id="1">Ending 1: Chasse, Whisk, and Promenade Link</a>
 
- <header><a id="1">Ending 1: Chasse, Whisk, and Promenade Link</a>
----------------------------------------------------------
-
- </header>### Man
+### Man
 
 Commence having danced steps 1-5 of the Chase near a corner
 
@@ -176,10 +173,9 @@ Commence having danced steps 1-5 of the Chase near a corner
 | Bronze | [Open Promenade](open_promenade.md) |
 | Silver | [Promenade Link](promenade_link.md); [Back Open Promenade](back_open_promenade.md) |
 
- <header><a id="2">Ending 2: Chasse, Whisk, and Point to PP</a>
-------------------------------------------------------
+## <a id="2">Ending 2: Chasse, Whisk, and Point to PP</a>
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 
@@ -235,10 +231,9 @@ Commence in Promenade Position, feet facing DC, body facing Centre
 | Bronze | [Open Promenade](open_promenade.md) |
 | Silver | [Promenade Link](promenade_link.md); [Back Open Promenade](back_open_promenade.md) |
 
- <header><a id="3">Ending 3: Chasse and Progressive Link</a>
----------------------------------------------------
+## <a id="3">Ending 3: Chasse and Progressive Link</a>
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 

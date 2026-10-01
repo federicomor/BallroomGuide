@@ -1,7 +1,6 @@
-<header>Quarter Turn to Right (PreBronze)
----------------------------------
+# Quarter Turn to Right (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

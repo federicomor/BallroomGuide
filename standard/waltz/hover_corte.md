@@ -1,7 +1,6 @@
-<header>Hover Corte (Gold)
-------------------
+# Hover Corte (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing LOD
 

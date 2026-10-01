@@ -1,0 +1,109 @@
+<!doctype html>
+{%- assign parts = page.path | split: "/" -%}
+{%- assign section = parts[0] -%}
+{%- if section == "standard" or section == "latin" -%}
+  {%- assign in_guide = true -%}
+  {%- if section == "standard" -%}{%- assign section_name = "Standard" -%}{%- else -%}{%- assign section_name = "Latin" -%}{%- endif -%}
+  {%- if parts.size == 3 -%}
+    {%- assign dance_slug = parts[1] -%}
+  {%- else -%}
+    {%- assign dance_slug = parts[1] | remove: ".md" -%}
+  {%- endif -%}
+  {%- assign dance = site.data.dances[section] | where: "slug", dance_slug | first -%}
+  {%- if dance -%}
+    {%- assign dance_name = dance.name -%}
+  {%- elsif dance_slug == "technique" -%}
+    {%- assign dance_name = section_name | append: " Technique" -%}
+  {%- endif -%}
+  {%- assign dance_url = "/" | append: section | append: "/" | append: dance_slug | append: ".html" -%}
+{%- endif -%}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if page.url == "/" %}
+  <title>{{ site.title }} · Ballroom & Latin step charts</title>
+  {%- elsif parts.size == 2 and dance %}
+  <title>{{ dance.name }} syllabus · {{ site.title }}</title>
+  {%- elsif dance_name and page.title %}
+  <title>{{ page.title }} · {{ dance_name }} · {{ site.title }}</title>
+  {%- else %}
+  <title>{{ page.title | default: site.title }} · {{ site.title }}</title>
+  {%- endif %}
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23182033'/%3E%3Cpath d='M9 23c3-9 7-14 14-14-4 3-6 7-7 14' fill='none' stroke='%23d9b26a' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body class="{{ section }} {% if page.url == '/' %}is-home{% elsif parts.size == 2 and dance %}is-syllabus{% elsif in_guide %}is-figure{% endif %}">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 23c3-9 7-14 14-14-4 3-6 7-7 14" /></svg>
+        <span>Ballroom Guide</span>
+      </a>
+      <nav class="nav" aria-label="Dances">
+        {%- for group in site.data.dances %}
+        {%- assign key = group[0] %}
+        <details class="menu">
+          <summary>{% if key == "standard" %}Standard{% else %}Latin{% endif %}</summary>
+          <ul>
+            {%- for d in group[1] %}
+            <li><a href="{{ '/' | append: key | append: '/' | append: d.slug | append: '.html' | relative_url }}">{{ d.name }}</a></li>
+            {%- endfor %}
+            <li class="sep"><a href="{{ '/' | append: key | append: '/technique.html' | relative_url }}">Technique</a></li>
+          </ul>
+        </details>
+        {%- endfor %}
+        <a class="nav-link" href="https://github.com/{{ site.repository }}">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  {%- if in_guide and parts.size == 2 and dance %}
+  <section class="dance-hero {{ section }}">
+    <div class="wrap">
+      <p class="eyebrow">{{ section_name }} · International Style</p>
+      <h1>{{ dance.name }}</h1>
+      <p class="lede">{{ dance.tagline }}</p>
+      {%- assign prefix = section | append: "/" | append: dance.slug | append: "/" %}
+      {%- assign figs = site.pages | where_exp: "p", "p.path contains prefix" %}
+      <dl class="facts">
+        <div><dt>Time</dt><dd>{{ dance.time }}</dd></div>
+        <div><dt>Tempo</dt><dd>{{ dance.tempo }} <small>bars/min</small></dd></div>
+        <div><dt>Figures</dt><dd>{{ figs.size }}</dd></div>
+      </dl>
+    </div>
+  </section>
+  {%- endif %}
+
+  <main class="wrap main">
+    {%- if in_guide %}
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span>{{ section_name }}</span>
+      {%- if parts.size == 3 and dance_name %}
+      <a href="{{ dance_url | relative_url }}">{{ dance_name }}</a>
+      {%- endif %}
+    </nav>
+    {%- endif %}
+    <article class="content">
+      {{ content }}
+    </article>
+    {%- if in_guide and parts.size == 3 and dance_name %}
+    <p class="back"><a href="{{ dance_url | relative_url }}">← All {{ dance_name }} {% if dance %}figures{% else %}topics{% endif %}</a></p>
+    {%- endif %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Ballroom Guide is an open, community-maintained reference for International Style ballroom and latin dancing.</p>
+      <p>Spotted a mistake? <a href="https://github.com/{{ site.repository }}{% if page.path and in_guide %}/blob/main/{{ page.path }}{% endif %}">Suggest an edit on GitHub</a>.</p>
+    </div>
+  </footer>
+  <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>

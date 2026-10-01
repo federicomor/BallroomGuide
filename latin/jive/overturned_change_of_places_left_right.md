@@ -1,7 +1,6 @@
-<header>Overturned Change of Places Left to Right (Gold)
-------------------------------------------------
+# Overturned Change of Places Left to Right (Gold)
 
- </header>Commence in Open Position with L to R Hand Hold
+Commence in Open Position with L to R Hand Hold
 
 ### Man
 

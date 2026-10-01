@@ -1,7 +1,6 @@
-<header>Brush Tap (Silver)
-------------------
+# Brush Tap (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

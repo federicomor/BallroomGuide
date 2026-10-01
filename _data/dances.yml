@@ -1,0 +1,52 @@
+standard:
+  - slug: waltz
+    name: Waltz
+    time: "3/4"
+    tempo: 28–30
+    tagline: Rise and fall, swing and sway, in three-four time.
+  - slug: tango
+    name: Tango
+    time: "2/4"
+    tempo: 31–33
+    tagline: Staccato action, flat feet and no rise and fall.
+  - slug: viennese
+    name: Viennese Waltz
+    time: "3/4"
+    tempo: 58–60
+    tagline: Fast, continuous rotation around the floor.
+  - slug: foxtrot
+    name: Foxtrot
+    time: "4/4"
+    tempo: 28–30
+    tagline: Long, smooth, travelling movement.
+  - slug: quickstep
+    name: Quickstep
+    time: "4/4"
+    tempo: 50–52
+    tagline: Light and fast, with runs, hops and locks.
+latin:
+  - slug: cha_cha
+    name: Cha Cha
+    time: "4/4"
+    tempo: 30–32
+    tagline: Crisp chasses on the four-and-one.
+  - slug: samba
+    name: Samba
+    time: "2/4"
+    tempo: 50–52
+    tagline: Bounce action and Brazilian rhythm.
+  - slug: rumba
+    name: Rumba
+    time: "4/4"
+    tempo: 25–27
+    tagline: Slow walks with continuous hip action.
+  - slug: paso
+    name: Paso Doble
+    time: "2/4"
+    tempo: 60–62
+    tagline: A Spanish march with the drama of the bullfight.
+  - slug: jive
+    name: Jive
+    time: "4/4"
+    tempo: 42–44
+    tagline: Kicks, flicks and a bouncing swing.

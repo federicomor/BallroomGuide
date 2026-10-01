@@ -1,7 +1,6 @@
-<header>Top Spin (Silver)
------------------
+# Top Spin (Silver)
 
- </header>### Man
+### Man
 
 Commence at a corner in OP, facing DW
 

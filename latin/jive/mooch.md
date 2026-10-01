@@ -1,7 +1,6 @@
-<header>Mooch (Bronze)
---------------
+# Mooch (Bronze)
 
- </header>Commence in Closed Position with Closed Hold
+Commence in Closed Position with Closed Hold
 
 ### Man
 

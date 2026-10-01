@@ -1,7 +1,6 @@
-<header> Rope Spinning (Silver)
------------------------
+# Rope Spinning (Silver)
 
- </header>Commence in Closed Position with L to R Hand Hold, with the Lady toward the Man's R side
+Commence in Closed Position with L to R Hand Hold, with the Lady toward the Man's R side
 
 ### Man
 

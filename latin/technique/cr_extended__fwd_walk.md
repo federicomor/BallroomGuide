@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Cha Cha/Rumba Extended Forward Walk
 
- <header>Cha Cha/Rumba Extended Forward Walk
------------------------------------
-
- </header>This type of Forward Walk creates a delay in the rhythm and may provide an emotional change of shape in a figure such as the Lady's [Spiral](../rumba/spiral.md), or [Alemana](../rumba/alemana.md). The description given below is for a RF Extended Forward Walk, as in the Spiral.
+This type of Forward Walk creates a delay in the rhythm and may provide an emotional change of shape in a figure such as the Lady's [Spiral](../rumba/spiral.md), or [Alemana](../rumba/alemana.md). The description given below is for a RF Extended Forward Walk, as in the Spiral.
 
  | 1 | Commence from step 2 of a Spiral with weight on LF | 3&amp; |
 |---|---|---|

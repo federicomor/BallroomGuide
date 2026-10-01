@@ -1,7 +1,6 @@
-<header>Natural Hover Telemark (Gold)
------------------------------
+# Natural Hover Telemark (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

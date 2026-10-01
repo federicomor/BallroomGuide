@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Cha Cha/Rumba Walks Backward
 
- <header>Cha Cha/Rumba Walks Backward
-----------------------------
-
- </header> | 1 | Commence, for example, with LF back, RF held forward with heel released and pressure on toe (Both legs straight) |
+ | 1 | Commence, for example, with LF back, RF held forward with heel released and pressure on toe (Both legs straight) |
 |---|---|
 | 2 | Using the "settling" hip movement, commence to move RF back on ball of foot, knee slightly flexed, until it passes under body, then extend back to toe |
 | 3 | With a smooth action, take weight over RF. Straighten right knee. Lower right heel, at a rate depending on the beat value of the step. A natural turn out of RF occurs, completing the rotational hip action |

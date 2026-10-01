@@ -1,10 +1,9 @@
-<header>Foot Change 6: Promenade or Counter Promenade Position to Contra Position (Bronze)
-----------------------------------------------------------------------------------
+# Foot Change 6: Promenade or Counter Promenade Position to Contra Position (Bronze)
 
 [Foot Change 6 Commenced in PP](#right)  
  [Foot Change 6 Commenced in CPP](#left)
 
- </header><a id="right">Foot Change 6 Commenced in PP</a>
+<a id="right">Foot Change 6 Commenced in PP</a>
 -----------------------------------------------
 
 ### Man
@@ -53,13 +52,13 @@ Commence in Promenade Position, facing DC
 |  |  |
 | **Commenced Facing DW** |  |
 | Bronze | [Travelling Bota Fogos Back](travel_bf_back.md); [Bota Fogos to PP &amp; CPP](bf_pp_cpp.md); [LF Solo Spot Volta](solo_spot_volta.md); [LF Continuous Solo Spot Volta](continuous_solo_spot_volta.md) |
-| Gold | [Foot Change 7](foot_change_7_contra_to_pp_cpp) |
+| Gold | [Foot Change 7](foot_change_7_contra_to_pp_cpp.md) |
 
 ### Follows to This Figure
 
  | **Ended Facing DW** |  |
 |---|---|
-| Gold | [Contra Bota Fogos](contra_bf.md); [Roundabout to R](roundabout.md); [Foot Change 7](foot_change_7_contra_to_pp_cpp) |
+| Gold | [Contra Bota Fogos](contra_bf.md); [Roundabout to R](roundabout.md); [Foot Change 7](foot_change_7_contra_to_pp_cpp.md) |
 
 <a id="left">Foot Change 6 Ended on LF</a>
 ------------------------------------------
@@ -107,10 +106,10 @@ Commence in Counter Promenade Position, Facing DC against LOD
  | **Commenced in CPP** | **Facing DW against LOD, as described in the charts above** |
 |---|---|
 | Bronze | [Bota Fogos to PP &amp; CPP](bf_pp_cpp.md); [RF Solo Spot Volta](solo_spot_volta.md); [RF Continuous Solo Spot Volta](continuous_solo_spot_volta.md) |
-| Gold | [Foot Change 7](foot_change_7_contra_to_pp_cpp) |
+| Gold | [Foot Change 7](foot_change_7_contra_to_pp_cpp.md) |
 
 ### Follows to This Figure
 
  | **Ended Facing DW against LOD** |  |
 |---|---|
-| Gold | [4-6 Contra Bota Fogos](contra_bf.md); [Roundabout to L](roundabout.md); [Foot Change 7](foot_change_7_contra_to_pp_cpp) |
+| Gold | [4-6 Contra Bota Fogos](contra_bf.md); [Roundabout to L](roundabout.md); [Foot Change 7](foot_change_7_contra_to_pp_cpp.md) |

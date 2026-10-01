@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Ronde Chasse (Silver)
 
- <header>Ronde Chasse (Silver)
----------------------
-
- </header> |  |  | Count |
+ |  |  | Count |
 |---|---|---|
 | 1 | Circle LF outward with toe in contact with floor toward end of preceding beat of music, then place LF crossed behind RF (Latin Cross). Hips central | 4 |
 | 2 | RF fwd and slightly to side, small step. Right knee commences to straighten, hips slightly to right | &amp; |

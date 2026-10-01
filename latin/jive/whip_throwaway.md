@@ -1,7 +1,6 @@
-<header>Throwaway Whip (Bronze)
------------------------
+# Throwaway Whip (Bronze)
 
- </header>Commence in Closed Position with Closed Hold
+Commence in Closed Position with Closed Hold
 
 ### Man
 

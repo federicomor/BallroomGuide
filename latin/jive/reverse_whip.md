@@ -1,7 +1,6 @@
-<header>Reverse Whip (Silver)
----------------------
+# Reverse Whip (Silver)
 
- </header>Commence in Closed Position with Closed Hold
+Commence in Closed Position with Closed Hold
 
 ### Man
 

@@ -1,7 +1,6 @@
-<header>Back Whisk (Bronze)
--------------------
+# Back Whisk (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing DC against LOD
 

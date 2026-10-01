@@ -1,7 +1,6 @@
-<header>Right Foot Walk (PreBronze)
----------------------------
+# Right Foot Walk (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing LOD
 

@@ -1,7 +1,6 @@
-<header>Sliding Doors (Gold)
---------------------
+# Sliding Doors (Gold)
 
- </header>Commence in Fan Position with L to R Hand Hold
+Commence in Fan Position with L to R Hand Hold
 
 ### Man
 
@@ -42,8 +41,8 @@
  | **Commenced in Fan Position** | **As described in the charts above** |
 |---|---|
 | Bronze | [Fan](fan.md); [Closed Hip Twist](closed_hip.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl) |
-| Gold | [Kiki Walks](kiki_walks); [Three Threes](three_threes.md); [Continuous Hip Twist](continuous_hip_twist.md); [Circular Hip Twist](circular_hip_twist.md) |
+| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl.md) |
+| Gold | [Kiki Walks](kiki_walks.md); [Three Threes](three_threes.md); [Continuous Hip Twist](continuous_hip_twist.md); [Circular Hip Twist](circular_hip_twist.md) |
 |  |  |
 | **Preceding Step 7** | **Commence the Sliding Doors from step 7** |
 | Gold | [Sliding Doors](sliding_doors.md) |

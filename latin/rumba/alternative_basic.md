@@ -1,7 +1,6 @@
-<header>Alternative Basic (PreBronze)
------------------------------
+# Alternative Basic (PreBronze)
 
- </header>Commence in Closed Position with Closed Hold
+Commence in Closed Position with Closed Hold
 
 ### Man
 
@@ -29,21 +28,21 @@
 
  | **Commenced in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic); [Alternative Basic](alternative_basic); [RF Cucaracha](cucaracha.md); [New York to RSP](new_york.md); [Spot Turn to L (Lady R)](spot_turn.md); [Underarm Turn to R](underarm_turn.md); [R Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to LSP](hand_to_hand.md); [Side Steps to L commenced with RF](side_step.md); [Side Steps to R commenced with RF](side_step.md); [RF Cuban Rock](cuban_rocks.md) |
+| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic.md); [Alternative Basic](alternative_basic.md); [RF Cucaracha](cucaracha.md); [New York to RSP](new_york.md); [Spot Turn to L (Lady R)](spot_turn.md); [Underarm Turn to R](underarm_turn.md); [R Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to LSP](hand_to_hand.md); [Side Steps to L commenced with RF](side_step.md); [Side Steps to R commenced with RF](side_step.md); [RF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Progressive Walks in LSP](progressive_walks_rsp_lsp.md); [Alemana](alemana.md); [Natural Top](natural_top.md); [Opening Out to R and L](opening_out_LR.md) |
-| Silver | [Reverse Top](reverse_top.md); [Aida](aida.md) with Double Spot Turn Ending; [Rope Spinning](rope_spinning) |
+| Silver | [Reverse Top](reverse_top.md); [Aida](aida.md) with Double Spot Turn Ending; [Rope Spinning](rope_spinning.md) |
 | Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Fencing](fencing.md); [Three Alemanas](three_alemanas.md) |
 |  |  |
 | **Preceding Step 4** | **Commence the Basic in Place from step 4** |
-| PreBronze | 1-3 [Basic in Place](alternative_basic.md); 1-3 [Closed Basic](closed_basic); [LF Cucaracha](cucaracha.md); [New York to LSP](new_york.md); [Spot Turn to R (Lady L)](spot_turn.md); [Underarm Turn to L](underarm_turn.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | 1-3 [Basic in Place](alternative_basic.md); 1-3 [Closed Basic](closed_basic.md); [LF Cucaracha](cucaracha.md); [New York to LSP](new_york.md); [Spot Turn to R (Lady L)](spot_turn.md); [Underarm Turn to L](underarm_turn.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Progressive Walks in RSP](progressive_walks_rsp_lsp.md); 1-3 [Opening Out to R and L](opening_out_LR.md) |
-| Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks) |
+| Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks.md) |
 
 ### Following Figures
 
  | **Ended in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic); [Alternative Basic](alternative_basic); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic.md); [Alternative Basic](alternative_basic.md); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Fan](fan.md) |
 | Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md) |
 |  |  |
@@ -54,7 +53,7 @@
 | Silver | 4-9 [Reverse Top](reverse_top.md) |
 |  |  |
 | **Following Step 3** | **Having danced only until step 3 of the Alternative Basic** |
-| PreBronze | 4-6 [Basic in Place](alternative_basic.md); 4-6 [Closed Basic](closed_basic); [RF Cucaracha](cucaracha.md); [Underarm Turn to R](underarm_turn.md); [R Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to LSP](hand_to_hand.md); [Side Steps to L commenced with RF](side_step.md); [Side Steps to R commenced with RF](side_step.md); [RF Cuban Rock](cuban_rocks.md) |
+| PreBronze | 4-6 [Basic in Place](alternative_basic.md); 4-6 [Closed Basic](closed_basic.md); [RF Cucaracha](cucaracha.md); [Underarm Turn to R](underarm_turn.md); [R Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to LSP](hand_to_hand.md); [Side Steps to L commenced with RF](side_step.md); [Side Steps to R commenced with RF](side_step.md); [RF Cuban Rock](cuban_rocks.md) |
 | Bronze | 4-6 [Fan](fan.md); [Alemana](alemana.md) |
 | Silver | [Aida](aida.md) |
 | Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Three Alemanas](three_alemanas.md) |

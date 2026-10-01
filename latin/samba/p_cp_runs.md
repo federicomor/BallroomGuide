@@ -1,7 +1,6 @@
-<header>Promenade &amp; Counter Promenade Runs (Gold)
----------------------------------------------
+# Promenade &amp; Counter Promenade Runs (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing DW  
  This figure does not use Bounce Action

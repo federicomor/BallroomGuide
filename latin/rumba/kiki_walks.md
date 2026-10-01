@@ -1,7 +1,6 @@
-<header>Kiki Walks (Gold)
------------------
+# Kiki Walks (Gold)
 
- </header>[Kiki Walks ended to the Side](#side)  
+[Kiki Walks ended to the Side](#side)  
  [Kiki Walks ended in Open Position](#open)  
  [Kiki Walks ended in Fan Position](#fan)
 
@@ -46,7 +45,7 @@ Commenced in Closed Position with L to R Hand Hold, with the Lady toward the Man
 |---|---|
 | PreBronze | 1-3 [Progressive Walks Back](progressive_walks.md) |
 | Bronze | [Alemana](alemana.md); [Natural Top](natural_top.md) |
-| Silver | [Rope Spinning](rope_spinning) |
+| Silver | [Rope Spinning](rope_spinning.md) |
 | Gold | [Three Threes](three_threes.md); [Three Alemanas](three_alemanas.md); [Continuous Hip Twist](continuous_hip_twist.md) |
 |  |  |
 | **Commenced in Shadow Position** | **Lady making no turn before step 1** |
@@ -59,7 +58,7 @@ Commenced in Closed Position with L to R Hand Hold, with the Lady toward the Man
 
  | **Ended in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | 4-6 [Basic in Place](alternative_basic.md); 4-6 [Closed Basic](closed_basic); 4-6 [Alternative Basic](alternative_basic); [RF Cucaracha](cucaracha.md); [Underarm Turn to R](underarm_turn.md); [R Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to LSP](hand_to_hand.md); [Side Steps to L commenced with RF](side_step.md); [Side Steps to R commenced with RF](side_step.md); [RF Cuban Rock](cuban_rocks.md) |
+| PreBronze | 4-6 [Basic in Place](alternative_basic.md); 4-6 [Closed Basic](closed_basic.md); 4-6 [Alternative Basic](alternative_basic.md); [RF Cucaracha](cucaracha.md); [Underarm Turn to R](underarm_turn.md); [R Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to LSP](hand_to_hand.md); [Side Steps to L commenced with RF](side_step.md); [Side Steps to R commenced with RF](side_step.md); [RF Cuban Rock](cuban_rocks.md) |
 | Bronze | 4-6 [Fan](fan.md); [Alemana](alemana.md) |
 | Silver | [Aida](aida.md) |
 | Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Three Alemanas](three_alemanas.md) |
@@ -115,7 +114,7 @@ Commenced in Closed Position with L to R Hand Hold, with the Lady toward the Man
 |---|---|
 | PreBronze | 1-3 [Progressive Walks Back](progressive_walks.md) |
 | Bronze | [Alemana](alemana.md); [Natural Top](natural_top.md) |
-| Silver | [Rope Spinning](rope_spinning) |
+| Silver | [Rope Spinning](rope_spinning.md) |
 | Gold | [Three Threes](three_threes.md); [Three Alemanas](three_alemanas.md); [Continuous Hip Twist](continuous_hip_twist.md) |
 |  |  |
 | **Commenced in Shadow Position** | **Lady making no turn before step 1** |
@@ -130,7 +129,7 @@ Commenced in Closed Position with L to R Hand Hold, with the Lady toward the Man
 |---|---|
 | PreBronze | [Open Basic](open_basic.md); [Progressive Walks Forward](progressive_walks.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md) |
 | Bronze | [Alemana](alemana.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Curl](curl) |
+| Silver | [Open Hip Twist](open_hip.md); [Curl](curl.md) |
 | Gold | [Three Alemanas](three_alemanas.md); [Three Threes](three_threes.md) |
 
 <a id="fan">Kiki Walks Ended in Fan Position</a>
@@ -180,7 +179,7 @@ Commenced in Closed Position with L to R Hand Hold, with the Lady toward the Man
 |---|---|
 | PreBronze | 1-3 [Progressive Walks Back](progressive_walks.md) |
 | Bronze | [Alemana](alemana.md); [Natural Top](natural_top.md) |
-| Silver | [Rope Spinning](rope_spinning) |
+| Silver | [Rope Spinning](rope_spinning.md) |
 | Gold | [Three Threes](three_threes.md); [Three Alemanas](three_alemanas.md); [Continuous Hip Twist](continuous_hip_twist.md) |
 |  |  |
 | **Commenced in Shadow Position** | **Lady making no turn before step 1** |

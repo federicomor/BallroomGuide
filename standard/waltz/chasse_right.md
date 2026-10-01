@@ -1,7 +1,6 @@
-<header>Progressive Chasse to Right (Bronze)
-------------------------------------
+# Progressive Chasse to Right (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

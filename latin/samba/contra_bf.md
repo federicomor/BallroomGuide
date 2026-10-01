@@ -1,7 +1,6 @@
-<header>Contra Bota Fogos (Gold)
-------------------------
+# Contra Bota Fogos (Gold)
 
- </header>### Man
+### Man
 
 Commence in R Contra Position with Closed Hold, Facing DW  
  This figure uses Bounce Action

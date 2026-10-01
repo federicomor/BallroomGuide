@@ -1,5 +1,4 @@
-<header>Oversway (Gold)
----------------
+# Oversway (Gold)
 
 [Ending 1: Transfer to PP](#1)  
  [Ending 2: Close to PP](#2)  
@@ -9,7 +8,7 @@
  [Ending 6: Natural Spin, Chasse, Whisk, and Promenade Link](#6)  
  [Ending 7: Natural Spin, Chasse, Whisk, and Close to PP](#7)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 
@@ -63,7 +62,7 @@ Commence in Closed Position, backing DC
 | Silver | [Promenade Link](promenade_link.md); [Outside Swivel](outside_swivel.md); [Brush Tap](brush_tap.md) |
 | Gold | [Fallaway Reverse &amp; Slip Pivot](fallaway_reverse.md) |
 
-<a id="#1">Ending 1: Transfer to Promenade Position</a>
+<a id="1">Ending 1: Transfer to Promenade Position</a>
 -------------------------------------------------------
 
 ### Man
@@ -103,7 +102,7 @@ Commence in Closed Position, backing Wall, having danced steps 1-4 of the Oversw
 | Silver | [Promenade Link](promenade_link.md); [Back Open Promenade](back_open_promenade.md); [Fallaway Promenade](fallaway_promenade.md) |
 | Gold | [The Chase](chase.md) |
 
-<a id="#2">Ending 2: Close to Promenade Position</a>
+<a id="2">Ending 2: Close to Promenade Position</a>
 ----------------------------------------------------
 
 ### Man
@@ -143,7 +142,7 @@ Commence in Closed Position, backing Wall, having danced steps 1-4 of the Oversw
 | Silver | [Promenade Link](promenade_link.md); [Back Open Promenade](back_open_promenade.md); [Fallaway Promenade](fallaway_promenade.md) |
 | Gold | [The Chase](chase.md) |
 
-<a id="#3">Ending 3: Chasse, Whisk, and Promenade Link</a>
+<a id="3">Ending 3: Chasse, Whisk, and Promenade Link</a>
 ----------------------------------------------------------
 
 ### Man
@@ -226,7 +225,7 @@ Commence in Closed Position, backing Wall, having danced steps 1-4 of the Oversw
 | Silver | [Promenade Link](promenade_link.md); [Back Open Promenade](back_open_promenade.md); [Fallaway Promenade](fallaway_promenade.md) |
 | Gold | [The Chase](chase.md) |
 
-<a id="#4">Ending 4: Chasse, Whisk, and Close to PP</a>
+<a id="4">Ending 4: Chasse, Whisk, and Close to PP</a>
 -------------------------------------------------------
 
 ### Man
@@ -282,7 +281,7 @@ Commence in Closed Position, backing Wall, having danced steps 1-4 of the Oversw
 | Silver | [Promenade Link](promenade_link.md); [Back Open Promenade](back_open_promenade.md); [Fallaway Promenade](fallaway_promenade.md) |
 | Gold | [The Chase](chase.md) |
 
-<a id="#5">Ending 5: Natural Spin to PP</a>
+<a id="5">Ending 5: Natural Spin to PP</a>
 -------------------------------------------
 
 ### Man
@@ -330,7 +329,7 @@ Commence in Closed Position, backing Wall, having danced steps 1-4 of the Oversw
 | Silver | [Promenade Link](promenade_link.md); [Back Open Promenade](back_open_promenade.md); [Fallaway Promenade](fallaway_promenade.md) |
 | Gold | [The Chase](chase.md) |
 
-<a id="#6">Ending 6: Natural Spin, Chasse, Whisk, and Promenade Link</a>
+<a id="6">Ending 6: Natural Spin, Chasse, Whisk, and Promenade Link</a>
 ------------------------------------------------------------------------
 
 ### Man
@@ -421,7 +420,7 @@ Commence in Closed Position, backing Wall, having danced steps 1-4 of the Oversw
 | Silver | [Promenade Link](promenade_link.md); [Back Open Promenade](back_open_promenade.md); [Fallaway Promenade](fallaway_promenade.md) |
 | Gold | [The Chase](chase.md) |
 
-<a id="#7">Ending 7: Natural Spin, Chasse, Whisk, and Close to PP</a>
+<a id="7">Ending 7: Natural Spin, Chasse, Whisk, and Close to PP</a>
 ---------------------------------------------------------------------
 
 ### Man

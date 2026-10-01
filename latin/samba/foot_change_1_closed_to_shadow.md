@@ -1,10 +1,9 @@
-<header>Foot Change 1: Closed Position to Shadow Position (Bronze)
-----------------------------------------------------------
+# Foot Change 1: Closed Position to Shadow Position (Bronze)
 
 [Foot Change 1 ended on RF](#right)  
  [Foot Change 1 ended on LF](#left)
 
- </header><a id="right">Foot Change 1 Ended on RF</a>
+<a id="right">Foot Change 1 Ended on RF</a>
 -------------------------------------------
 
 ### Man

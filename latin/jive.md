@@ -2,7 +2,7 @@ International Jive Syllabus
 ---------------------------
 
   
- | Figures ------- | Variations ---------- |
+ | Figures | Variations |
 |---|---|
 |  |
 | ### PreBronze |  |

@@ -1,10 +1,9 @@
-<header>Foot Change 7: Contra Position to Promenade or Counter Promenade Position (Bronze)
-----------------------------------------------------------------------------------
+# Foot Change 7: Contra Position to Promenade or Counter Promenade Position (Bronze)
 
 [Foot Change 7 commenced in R Contra Position](#right)  
  [Foot Change 7 commenced in L Contra Position](#left)
 
- </header><a id="right">Foot Change 7 Commenced in Right Contra Position</a>
+<a id="right">Foot Change 7 Commenced in Right Contra Position</a>
 ------------------------------------------------------------------
 
 ### Man

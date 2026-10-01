@@ -1,10 +1,9 @@
-<header>Solo Spot Voltas (Bronze)
--------------------------
+# Solo Spot Voltas (Bronze)
 
 [LF Solo Spot Volta](#left)  
  [RF Solo Spot Volta](#right)
 
- </header><a id="left">LF Solo Spot Volta</a>
+<a id="left">LF Solo Spot Volta</a>
 -----------------------------------
 
 ### Man

@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Side Chasse (PreBronze)
 
- <header>Side Chasse (PreBronze)
------------------------
-
- </header> |  |  | Count |
+ |  |  | Count |
 |---|---|---|
 | 1 | LF to side, small step. Knee commences to straighten | 4 |
 | 2 | Move RF toward LF (or close RF to LF). Knee slightly relaxed | &amp; |

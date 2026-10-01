@@ -1,7 +1,6 @@
-<header>Open Impetus (Silver)
----------------------
+# Open Impetus (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing LOD
 

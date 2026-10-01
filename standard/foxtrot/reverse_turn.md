@@ -1,7 +1,6 @@
-<header>Reverse Turn &amp; Feather Finish (PreBronze)
----------------------------------------------
+# Reverse Turn &amp; Feather Finish (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

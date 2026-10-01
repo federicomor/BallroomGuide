@@ -1,7 +1,6 @@
-<header>Fallaway Reverse Turn (Silver)
-------------------------------
+# Fallaway Reverse Turn (Silver)
 
- </header>Commence in Closed or Contact Position
+Commence in Closed or Contact Position
 
  | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|

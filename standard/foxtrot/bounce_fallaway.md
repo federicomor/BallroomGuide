@@ -1,7 +1,6 @@
-<header>Bounce Fallaway with Weave Ending (Gold)
-----------------------------------------
+# Bounce Fallaway with Weave Ending (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

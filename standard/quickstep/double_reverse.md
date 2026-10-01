@@ -1,7 +1,6 @@
-<header>Double Reverse Spin (Bronze)
-----------------------------
+# Double Reverse Spin (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

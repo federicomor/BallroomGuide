@@ -1,7 +1,6 @@
-<header>Reverse Outside Swivel (Silver)
--------------------------------
+# Reverse Outside Swivel (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

@@ -1,7 +1,6 @@
-<header>Cross Chasse (Bronze)
----------------------
+# Cross Chasse (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

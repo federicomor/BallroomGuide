@@ -1,7 +1,6 @@
-<header>Reverse Fleckerl (Silver)
--------------------------
+# Reverse Fleckerl (Silver)
 
- </header>### Man
+### Man
 
 Commence facing LOD
 

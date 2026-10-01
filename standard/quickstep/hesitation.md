@@ -1,7 +1,6 @@
-<header>Natural Turn with Hesitation (PreBronze)
-----------------------------------------
+# Natural Turn with Hesitation (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

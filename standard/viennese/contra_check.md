@@ -1,7 +1,6 @@
-<header>Contra Check (Gold)
--------------------
+# Contra Check (Gold)
 
- </header>### Man
+### Man
 
 Commence facing LOD
 

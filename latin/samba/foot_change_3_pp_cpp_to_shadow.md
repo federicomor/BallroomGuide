@@ -1,10 +1,9 @@
-<header>Foot Change 3: Promenade or Counter Promenade Position to Shadow Position (Bronze)
-----------------------------------------------------------------------------------
+# Foot Change 3: Promenade or Counter Promenade Position to Shadow Position (Bronze)
 
 [Foot Change 3 ended on RF](#right)  
  [Foot Change 3 ended on LF](#left)
 
- </header><a id="right">Foot Change 3 Ended on RF</a>
+<a id="right">Foot Change 3 Ended on RF</a>
 -------------------------------------------
 
 ### Man

@@ -1,13 +1,10 @@
-<header>Plait (Silver)
---------------
+# Plait (Silver)
 
 [RF Plait](#RF)  
  [LF Plait](#LF)
+## <a id="RF">RF Plait</a>
 
- </header> <header><a id="RF">RF Plait</a>
------------------------
-
- </header>### Man
+### Man
 
 Commence in Open Position with L to R Hand Hold, Backing DW  
  This figure does not use Bounce Action
@@ -79,10 +76,9 @@ Commence in Closed Position with Closed Hold, Facing DW
 | Silver | [LF Plait](plait.md) |
 | Gold | 4-6 [Natural Roll](natural_roll.md) |
 
- <header><a id="LF">LF Plait</a>
------------------------
+## <a id="LF">LF Plait</a>
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Backing DC  
  This figure does not use Bounce Action

@@ -1,10 +1,9 @@
-<header>Whisk (PreBronze)
------------------
+# Whisk (PreBronze)
 
 [Whisk to Left](#left)  
  [Whisk to Right](#right)
 
- </header><a id="left">Whisk to Left</a>
+<a id="left">Whisk to Left</a>
 ------------------------------
 
 ### Man

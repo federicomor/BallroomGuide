@@ -1,7 +1,6 @@
-<header>Spanish Arms (Silver)
----------------------
+# Spanish Arms (Silver)
 
- </header>Commence in Open Position with Double Hand Hold
+Commence in Open Position with Double Hand Hold
 
 ### Man
 

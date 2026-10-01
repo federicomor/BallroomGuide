@@ -1,7 +1,6 @@
-<header>Natural Basic (PreBronze)
--------------------------
+# Natural Basic (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing LOD  
  This figure uses Bounce Action

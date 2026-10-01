@@ -1,7 +1,6 @@
-<header>Fallaway Promenade (Silver)
----------------------------
+# Fallaway Promenade (Silver)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 

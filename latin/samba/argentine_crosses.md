@@ -1,7 +1,6 @@
-<header>Argentine Crosses (Silver)
---------------------------
+# Argentine Crosses (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing Wall  
  This figure does not use Bounce Action

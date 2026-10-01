@@ -1,7 +1,6 @@
-<header>Chasse Cape (Gold)
-------------------
+# Chasse Cape (Gold)
 
- </header>Commence in Closed or Contact Position
+Commence in Closed or Contact Position
 
  | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|
@@ -63,18 +62,15 @@
 
  | Gold | Spanish Line in Inverted PP - Flamenco Taps |
 |---|---|
-
- <header>Additional Endings to Chasse Cape
----------------------------------
+## Additional Endings to Chasse Cape
 
 [Ending 1: Type of Counter Promenade Close and Chasse](#1)  
  [Ending 2: Syncopated Chasse](#2)  
  [Ending 3: Lady's Spin to Right](#3)
 
- </header> <header><a id="1">Ending 1: Type of Counter Promenade Close and Chasse</a>
-------------------------------------------------------------------
+## <a id="1">Ending 1: Type of Counter Promenade Close and Chasse</a>
 
- </header> | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
+ | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|
 | 1 | LF fwd in LSP | Facing LOD | 1/8 to L | HF | Weight change | 1 |
 | 2 | Close RF to LF without weight | Facing centre | 1/4 to L between 1&amp;2 | B of both feet or BF | Return to normal hold | 2 |
@@ -88,10 +84,9 @@
 | 3 | LF to side | " | No turn | B or BF | 3 |
 | 4 | Close RF to LF | " | " | B or BF | 4 |
 
- <header><a id="2">Ending 2: Syncopated Chasse</a>
------------------------------------------
+## <a id="2">Ending 2: Syncopated Chasse</a>
 
- </header> | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
+ | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|
 | 1 | LF fwd in LSP | Facing LOD | 1/8 to L | HF | Weight change | 1 |
 | 2 | RF to side | Facing centre | 1/4 to L between 1&amp;2 | B | Return to normal hold | 2 |
@@ -107,10 +102,9 @@
 | 3 | LF to side | " | " | B or BF | 3 |
 | 4 | Close RF to LF | " | " | B or BF | 4 |
 
- <header><a id="3">Ending 3: Lady's Spin to Right</a>
---------------------------------------------
+## <a id="3">Ending 3: Lady's Spin to Right</a>
 
- </header> | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
+ | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|
 | 1 | Close LF to RF | Facing centre | 3/8 to L | B of both feet | Return L arm to normal position | 1 |
 | 2.3 | 2 [Sur Place](sur_place.md), RL | " | No turn | B or BF | Raise L arm and circle L hand very slightly clockwise, then lower to normal position | 2.&amp; |

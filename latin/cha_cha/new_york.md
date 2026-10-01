@@ -1,10 +1,9 @@
-<header>New York (PreBronze)
---------------------
+# New York (PreBronze)
 
 [New York to LSP](#lsp)  
  [New York to RSP](#rsp)
 
- </header><a id="lsp">New York to Left Side Position</a>
+<a id="lsp">New York to Left Side Position</a>
 ----------------------------------------------
 
 Commence in Open CPP, with L to R hand hold

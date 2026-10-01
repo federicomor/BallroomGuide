@@ -1,7 +1,6 @@
-<header>Link (PreBronze)
-----------------
+# Link (PreBronze)
 
- </header>Commence in Open Position with L to R Hand Hold
+Commence in Open Position with L to R Hand Hold
 
 ### Man
 

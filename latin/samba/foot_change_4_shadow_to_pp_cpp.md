@@ -1,10 +1,9 @@
-<header>Foot Change 4: Shadow Position to Promenade or Counter Promenade Position (Bronze)
-----------------------------------------------------------------------------------
+# Foot Change 4: Shadow Position to Promenade or Counter Promenade Position (Bronze)
 
 [Foot Change 4 commenced with weight on RF](#right)  
  [Foot Change 4 commenced with weight on LF](#left)
 
- </header><a id="right">Foot Change 4 Commenced with Weight on RF</a>
+<a id="right">Foot Change 4 Commenced with Weight on RF</a>
 -----------------------------------------------------------
 
 ### Man

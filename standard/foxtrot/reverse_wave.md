@@ -1,7 +1,6 @@
-<header>Reverse Wave (Silver)
----------------------
+# Reverse Wave (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

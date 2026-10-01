@@ -1,7 +1,6 @@
-<header>Closed Promenade (PreBronze)
-----------------------------
+# Closed Promenade (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 

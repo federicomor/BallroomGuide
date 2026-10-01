@@ -1,10 +1,9 @@
-<header>Rolling off the Arm (Silver)
-----------------------------
+# Rolling off the Arm (Silver)
 
 [Spin Ending 1 (RSP to Closed)](#1)  
  [Spin Ending 2 (Foot Change: RSP to Shadow)](foot_change_5_rsp_to_shadow.md)
 
- </header>### Man
+### Man
 
 Commence in RSP with Crossed Double Hand Hold, Facing LOD  
  The Man's steps in this figure use Bounce Action
@@ -80,11 +79,9 @@ Commence in RSP with Crossed Double Hand Hold, Facing LOD
  | **Ended Facing LOD** |  |
 |---|---|
 | Silver | [Foot Change 5](foot_change_5_rsp_to_shadow.md) |
+## <a id="1">Spin Ending 1 (RSP to Closed)</a>
 
- <header><a id="1">Spin Ending 1 (RSP to Closed)</a>
--------------------------------------------
-
- </header>### Man
+### Man
 
 Commence in RSP with R to L Hand Hold, Facing LOD, having danced steps 1-3 of the Rolling off the Arm  
  This figure uses Bounce Action
@@ -135,7 +132,6 @@ Commence in RSP with L to R hand Hold, Facing LOD, having danced steps 1-4 of th
 | Bronze | [Reverse Turn](reverse_turn.md) |
 | Gold | [Reverse Roll](reverse_roll.md) |
 
- <header>Spin Ending 2 (RSP to Shadow)
------------------------------
+## Spin Ending 2 (RSP to Shadow)
 
- </header>**q.v.** [**Foot Change 5: RSP to Shadow**](foot_change_5_rsp_to_shadow.md)
+**q.v.** [**Foot Change 5: RSP to Shadow**](foot_change_5_rsp_to_shadow.md)

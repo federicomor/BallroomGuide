@@ -1,10 +1,9 @@
-<header>Shoulder to Shoulder (PreBronze)
---------------------------------
+# Shoulder to Shoulder (PreBronze)
 
 [Left Side Shoulder to Shoulder](#left)  
  [Right Side Shoulder to Shoulder](#right)
 
- </header><a id="left">Left Side Shoulder to Shoulder</a>
+<a id="left">Left Side Shoulder to Shoulder</a>
 -----------------------------------------------
 
 Commence in Closed Position with Closed Hold or with Double Hand Hold in Open or Closed Position

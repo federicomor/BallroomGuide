@@ -1,7 +1,6 @@
-<header>Change Hands Behind Back (PreBronze)
-------------------------------------
+# Change Hands Behind Back (PreBronze)
 
- </header>Commence in Open Position with L to R Hand Hold
+Commence in Open Position with L to R Hand Hold
 
 ### Man
 

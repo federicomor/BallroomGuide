@@ -1,7 +1,6 @@
-<header>Reverse Pivot (Bronze)
-----------------------
+# Reverse Pivot (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing LOD
 

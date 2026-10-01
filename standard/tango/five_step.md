@@ -1,7 +1,6 @@
-<header>Five Step (Gold)
-----------------
+# Five Step (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW at a corner
 

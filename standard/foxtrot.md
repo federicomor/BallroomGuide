@@ -2,7 +2,7 @@ International Foxtrot Syllabus
 ------------------------------
 
   
- | Figures ------- | Variations ---------- |
+ | Figures | Variations |
 |---|---|
 |  |
 | [**Prep Step**](foxtrot/prep_step.md) | *The Prep Step is not a figure of any Syllabus level per se, but a method of commencing the dance* |

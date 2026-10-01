@@ -1,7 +1,6 @@
-<header>Tipple Chasse to R (Bronze)
----------------------------
+# Tipple Chasse to R (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing LOD
 

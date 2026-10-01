@@ -1,7 +1,6 @@
-<header>Progressive Basic (PreBronze)
------------------------------
+# Progressive Basic (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing DW  
  This figure uses Bounce Action

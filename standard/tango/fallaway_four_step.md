@@ -1,7 +1,6 @@
-<header>Fallaway Four Step (Gold)
--------------------------
+# Fallaway Four Step (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW at a corner
 

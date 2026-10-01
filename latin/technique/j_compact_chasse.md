@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Compact Chasse (PreBronze)
 
- <header>Compact Chasse (PreBronze)
---------------------------
-
- </header>Commence with weight over ball of RF, heel lightly touching the floor. LF held slightly to side on inside edge of ball of foot, knees slightly flexed and veering inward.
+Commence with weight over ball of RF, heel lightly touching the floor. LF held slightly to side on inside edge of ball of foot, knees slightly flexed and veering inward.
 
 As a preparation to move, use a slight raising and lowering of R heel, accompanied by a sympathetic body rise and fall (Count "a")
 

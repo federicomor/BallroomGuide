@@ -1,7 +1,6 @@
-<header>Hover Feather (Silver)
-----------------------
+# Hover Feather (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC, body facing LOD
 

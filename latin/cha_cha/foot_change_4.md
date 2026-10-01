@@ -1,7 +1,6 @@
-<header>Foot Change 4 (Gold)
---------------------
+# Foot Change 4 (Gold)
 
- </header>### Right Shadow Position to Open Position
+### Right Shadow Position to Open Position
 
 Commence in Right Shadow Position
 

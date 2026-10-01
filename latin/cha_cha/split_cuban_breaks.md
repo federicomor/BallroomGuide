@@ -1,13 +1,10 @@
-<header>Split Cuban Breaks (Silver)
----------------------------
+# Split Cuban Breaks (Silver)
 
 [Split Cuban Break commenced with LF](#lf)  
  [Split Cuban Break commenced with RF](#rf)
+## Split <a id="lf">Cuban Break</a> commenced with LF
 
- </header> <header>Split <a id="lf">Cuban Break</a> commenced with LF
---------------------------------------------------
-
- </header>Commence in Open CPP with L to R hand hold
+Commence in Open CPP with L to R hand hold
 
 ### Man
 
@@ -68,10 +65,9 @@
 | Bronze | [Three Cha Chas in LSP](three_cha_chas_in_RSP_LSP.md#lsp) (from step 4) |
 | Silver | [LF Cuban Break](cuban_breaks.md); [Split Cuban Break commenced with LF](cuban_breaks.md#split) |
 
- <header><a id="rf">Split Cuban Break</a> commenced with RF
---------------------------------------------------
+## <a id="rf">Split Cuban Break</a> commenced with RF
 
- </header>Commence in Open PP with R to L hand hold
+Commence in Open PP with R to L hand hold
 
 ### Man
 

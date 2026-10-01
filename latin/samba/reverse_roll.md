@@ -1,7 +1,6 @@
-<header>Reverse Roll (Gold)
--------------------
+# Reverse Roll (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing LOD  
  This figure does not use Bounce Action

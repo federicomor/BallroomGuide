@@ -1,7 +1,6 @@
-<header>Natural Spin Turn (PreBronze)
------------------------------
+# Natural Spin Turn (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

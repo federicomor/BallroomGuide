@@ -1,7 +1,6 @@
-<header>Change of Places Right to Left (PreBronze)
-------------------------------------------
+# Change of Places Right to Left (PreBronze)
 
- </header>Commence in Closed Position with Closed Hold
+Commence in Closed Position with Closed Hold
 
 ### Man
 

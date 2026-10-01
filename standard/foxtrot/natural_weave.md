@@ -1,7 +1,6 @@
-<header>Natural Weave (Bronze)
-----------------------
+# Natural Weave (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

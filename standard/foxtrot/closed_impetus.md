@@ -1,7 +1,6 @@
-<header>Closed Impetus &amp; Feather Finish (PreBronze)
------------------------------------------------
+# Closed Impetus &amp; Feather Finish (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing LOD
 

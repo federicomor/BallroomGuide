@@ -1,13 +1,10 @@
-<header>Progressive Walks in RSP &amp; LSP (Bronze)
--------------------------------------------
+# Progressive Walks in RSP &amp; LSP (Bronze)
 
 [Progressive Walks in RSP](#rsp)  
  [Progressive Walks in LSP](#lsp)
+## <a id="rsp">Progressive Walks in RSP</a>
 
- </header> <header><a id="rsp">Progressive Walks in RSP</a>
-----------------------------------------
-
- </header>Commence in RSP with R to L hand hold
+Commence in RSP with R to L hand hold
 
 ### Man
 
@@ -41,7 +38,7 @@
 
  | **Ended in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | 4-6 [Basic in Place](alternative_basic.md); 4-6 [Closed Basic](closed_basic); 4-6 [Alternative Basic](alternative_basic); [RF Cucaracha](cucaracha.md); [Underarm Turn to R](underarm_turn.md); [R Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to LSP](hand_to_hand.md); [Side Steps to L commenced with RF](side_step.md); [Side Steps to R commenced with RF](side_step.md); [RF Cuban Rock](cuban_rocks.md) |
+| PreBronze | 4-6 [Basic in Place](alternative_basic.md); 4-6 [Closed Basic](closed_basic.md); 4-6 [Alternative Basic](alternative_basic.md); [RF Cucaracha](cucaracha.md); [Underarm Turn to R](underarm_turn.md); [R Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to LSP](hand_to_hand.md); [Side Steps to L commenced with RF](side_step.md); [Side Steps to R commenced with RF](side_step.md); [RF Cuban Rock](cuban_rocks.md) |
 | Bronze | 4-6 [Fan](fan.md); [Alemana](alemana.md) |
 | Silver | [Aida](aida.md) |
 | Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Three Alemanas](three_alemanas.md) |
@@ -52,10 +49,9 @@
 | **Ended in RSP** | **Making no turn between steps 5-6 and stepping fwd on step 6** |
 | PreBronze | [New York to RSP](new_york.md); [Spot Turn to L](spot_turn.md) |
 
- <header><a id="lsp">Progressive Walks in LSP</a>
-----------------------------------------
+## <a id="lsp">Progressive Walks in LSP</a>
 
- </header>Commence in LSP with L to R hand hold
+Commence in LSP with L to R hand hold
 
 ### Man
 
@@ -89,7 +85,7 @@
 
  | **Ended in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic); [Alternative Basic](alternative_basic); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic.md); [Alternative Basic](alternative_basic.md); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Fan](fan.md) |
 | Silver | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md) |
 |  |  |

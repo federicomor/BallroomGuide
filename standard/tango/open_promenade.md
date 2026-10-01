@@ -1,7 +1,6 @@
-<header>Open Promenade (Bronze)
------------------------
+# Open Promenade (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 

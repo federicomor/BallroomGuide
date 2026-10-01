@@ -1,7 +1,6 @@
-<header>American Spin (Bronze)
-----------------------
+# American Spin (Bronze)
 
- </header>Commence in Open Position with L to R Hand Hold
+Commence in Open Position with L to R Hand Hold
 
 ### Man
 

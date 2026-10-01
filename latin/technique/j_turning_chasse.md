@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Turning Chasse (PreBronze)
 
- <header>Turning Chasse (PreBronze)
---------------------------
-
- </header>The Turning Chasse may be commenced on LF or RF, and are danced as the [Side Chasse](j_side_chasse.md), where the foot positions used on steps 1 and 3 may vary, depending on individual interpretation of speed of turn.
+The Turning Chasse may be commenced on LF or RF, and are danced as the [Side Chasse](j_side_chasse.md), where the foot positions used on steps 1 and 3 may vary, depending on individual interpretation of speed of turn.
 
 ### Note about the Jive Chasse
 

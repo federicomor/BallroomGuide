@@ -1,7 +1,6 @@
-<header>Natural Roll (Gold)
--------------------
+# Natural Roll (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing LOD  
  This figure does not use Bounce Action

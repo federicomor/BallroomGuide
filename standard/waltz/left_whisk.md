@@ -1,7 +1,6 @@
-<header>Left Whisk (Gold)
------------------
+# Left Whisk (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing LOD
 

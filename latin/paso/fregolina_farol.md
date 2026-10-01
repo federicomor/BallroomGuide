@@ -1,9 +1,8 @@
-<header>Fregolina (Gold)
-----------------
+# Fregolina (Gold)
 
 [The Farol (Gold)](#farol)
 
- </header>Commence in Closed or Contact Position
+Commence in Closed or Contact Position
 
  | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|

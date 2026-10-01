@@ -1,7 +1,6 @@
-<header>Natural Twist Turn (Bronze)
----------------------------
+# Natural Twist Turn (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 

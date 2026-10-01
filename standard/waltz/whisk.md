@@ -1,7 +1,6 @@
-<header>Whisk (PreBronze)
------------------
+# Whisk (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

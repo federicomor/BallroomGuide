@@ -1,7 +1,6 @@
-<header>Hockey Stick (Bronze)
----------------------
+# Hockey Stick (Bronze)
 
- </header>Commence in Fan Position with L to R Hand Hold
+Commence in Fan Position with L to R Hand Hold
 
 ### Man
 
@@ -30,8 +29,8 @@
  | **Commenced in Fan Position** | **As described in the charts above** |
 |---|---|
 | Bronze | [Fan](fan.md); [Closed Hip Twist](closed_hip.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl) |
-| Gold | [Kiki Walks](kiki_walks); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
+| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl.md) |
+| Gold | [Kiki Walks](kiki_walks.md); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
 |  |  |
 | **Preceding Step 4** | **Commence the Hockey Stick from step 4** |
 | Bronze | 1-6 [Natural Top](natural_top.md) |
@@ -42,7 +41,7 @@
 |---|---|
 | PreBronze | [Open Basic](open_basic.md); [Progressive Walks Forward](progressive_walks.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md) |
 | Bronze | [Alemana](alemana.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Curl](curl) |
+| Silver | [Open Hip Twist](open_hip.md); [Curl](curl.md) |
 | Gold | [Three Alemanas](three_alemanas.md); [Three Threes](three_threes.md) |
 |  |  |
 | **Ended to Side in Open CPP** | **Man takes step 6 as RF diag fwd. Lady turns an additional 1/4 to L between 5-6 to take step 6 as LF diag fwd** |

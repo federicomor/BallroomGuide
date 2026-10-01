@@ -1,7 +1,6 @@
-<header>Back Lock (Bronze)
-------------------
+# Back Lock (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing DW
 

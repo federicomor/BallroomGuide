@@ -1,7 +1,6 @@
-<header>Banderillas (Silver)
---------------------
+# Banderillas (Silver)
 
- </header>Commence with Lady on L side, almost L hip to L hip, in a type of Promenade Position
+Commence with Lady on L side, almost L hip to L hip, in a type of Promenade Position
 
  | **Man** | **Foot Position** | **Alignment** | **Turn** | **Foot-    work** | **Lead &amp; Shape** | **Count** |
 |---|---|---|---|---|---|---|

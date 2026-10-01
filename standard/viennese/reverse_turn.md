@@ -1,7 +1,6 @@
-<header>Reverse Turn (Bronze)
----------------------
+# Reverse Turn (Bronze)
 
- </header>### Man
+### Man
 
 Commence facing DW
 

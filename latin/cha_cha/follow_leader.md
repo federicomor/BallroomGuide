@@ -1,7 +1,6 @@
-<header>Follow my Leader (Gold)
------------------------
+# Follow my Leader (Gold)
 
- </header>Commence in Open Position
+Commence in Open Position
 
 ### Man
 

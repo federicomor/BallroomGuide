@@ -1,7 +1,6 @@
-<header>Hover Cross (Silver)
---------------------
+# Hover Cross (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW at a corner
 

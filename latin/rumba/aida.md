@@ -1,7 +1,6 @@
-<header>Aida (Silver)
--------------
+# Aida (Silver)
 
- </header>[Aida](#1)  
+[Aida](#1)  
  [Aida with Rock Ending](#2)  
  [Aida with Double Spot Turn Ending](#3)
 
@@ -42,9 +41,9 @@ Commence in Closed Position with Closed Hold
 
 <a></a> | **Commenced in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | 1-3 [Basic in Place](basic_in_place.md); 1-3 [Closed Basic](closed_basic); 1-3 [Alternative Basic](alternative_basic); [LF Cucaracha](cucaracha.md); [New York to LSP](new_york.md); [Spot Turn to R (Lady L)](spot_turn.md); [Underarm Turn to L](underarm_turn.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | 1-3 [Basic in Place](basic_in_place.md); 1-3 [Closed Basic](closed_basic.md); 1-3 [Alternative Basic](alternative_basic.md); [LF Cucaracha](cucaracha.md); [New York to LSP](new_york.md); [Spot Turn to R (Lady L)](spot_turn.md); [Underarm Turn to L](underarm_turn.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Progressive Walks in RSP](progressive_walks_rsp_lsp.md); 1-3 [Opening Out to R and L](opening_out_LR.md) |
-| Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks) |
+| Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks.md) |
 |  |  |
 | **Commenced with Lady's Spiral Action** | **As per Man's notes 1-3 and Lady's note 1 above** |
 | Bronze | 1-3 [Opening Out to R and L](opening_out_LR.md) |
@@ -100,9 +99,9 @@ Commence in Closed Position with Closed Hold
 
 <a></a> | **Commenced in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | 1-3 [Basic in Place](basic_in_place.md); 1-3 [Closed Basic](closed_basic); 1-3 [Alternative Basic](alternative_basic); [LF Cucaracha](cucaracha.md); [New York to LSP](new_york.md); [Spot Turn to R (Lady L)](spot_turn.md); [Underarm Turn to L](underarm_turn.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | 1-3 [Basic in Place](basic_in_place.md); 1-3 [Closed Basic](closed_basic.md); 1-3 [Alternative Basic](alternative_basic.md); [LF Cucaracha](cucaracha.md); [New York to LSP](new_york.md); [Spot Turn to R (Lady L)](spot_turn.md); [Underarm Turn to L](underarm_turn.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Progressive Walks in RSP](progressive_walks_rsp_lsp.md); 1-3 [Opening Out to R and L](opening_out_LR.md) |
-| Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks) |
+| Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks.md) |
 |  |  |
 | **Commenced with Lady's Spiral Action** | **As per Man's notes 1-3 and Lady's note 1 above** |
 | Bronze | 1-3 [Opening Out to R and L](opening_out_LR.md) |
@@ -166,9 +165,9 @@ Commence in Closed Position with Closed Hold
 
  | **Commenced in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | 1-3 [Basic in Place](basic_in_place.md); 1-3 [Closed Basic](closed_basic); 1-3 [Alternative Basic](alternative_basic); [LF Cucaracha](cucaracha.md); [New York to LSP](new_york.md); [Spot Turn to R (Lady L)](spot_turn.md); [Underarm Turn to L](underarm_turn.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | 1-3 [Basic in Place](basic_in_place.md); 1-3 [Closed Basic](closed_basic.md); 1-3 [Alternative Basic](alternative_basic.md); [LF Cucaracha](cucaracha.md); [New York to LSP](new_york.md); [Spot Turn to R (Lady L)](spot_turn.md); [Underarm Turn to L](underarm_turn.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Progressive Walks in RSP](progressive_walks_rsp_lsp.md); 1-3 [Opening Out to R and L](opening_out_LR.md) |
-| Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks) |
+| Gold | [RF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks.md) |
 |  |  |
 | **Commenced with Lady's Spiral Action** | **As per Man's notes 1-3 and Lady's note 1 above** |
 | Bronze | 1-3 [Opening Out to R and L](opening_out_LR.md) |
@@ -178,7 +177,7 @@ Commence in Closed Position with Closed Hold
 
  | **Ended in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic); [Alternative Basic](alternative_basic); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic.md); [Alternative Basic](alternative_basic.md); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Fan](fan.md) |
 | Silver | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md) |
 |  |  |

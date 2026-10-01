@@ -1,7 +1,6 @@
-<header>Back Corte (PreBronze)
-----------------------
+# Back Corte (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

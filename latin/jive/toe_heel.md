@@ -1,7 +1,6 @@
-<header>Toe Heel Swivels (Gold)
------------------------
+# Toe Heel Swivels (Gold)
 
- </header>Commence in Open Position with Double Hand Hold
+Commence in Open Position with Double Hand Hold
 
 ### Man
 

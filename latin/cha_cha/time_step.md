@@ -1,7 +1,6 @@
-<header>Time Steps (PreBronze)
-----------------------
+# Time Steps (PreBronze)
 
- </header>Commence in Closed Position, without hold
+Commence in Closed Position, without hold
 
 ### Man
 

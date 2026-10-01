@@ -1,7 +1,6 @@
-<header>Natural Fleckerl (Gold)
------------------------
+# Natural Fleckerl (Gold)
 
- </header>### Man
+### Man
 
 Commence facing against LOD
 

@@ -1,7 +1,6 @@
-<header>Basic Weave (Bronze)
---------------------
+# Basic Weave (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing DC
 

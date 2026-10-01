@@ -1,7 +1,6 @@
-<header>Reverse Corte (Bronze)
-----------------------
+# Reverse Corte (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing LOD
 

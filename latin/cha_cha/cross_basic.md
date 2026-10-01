@@ -1,7 +1,6 @@
-<header>Cross Basic (Silver)
---------------------
+# Cross Basic (Silver)
 
- </header>Commence in Closed Position
+Commence in Closed Position
 
 ### Man
 

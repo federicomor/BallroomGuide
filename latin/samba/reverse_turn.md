@@ -1,7 +1,6 @@
-<header>Reverse Turn (Bronze)
----------------------
+# Reverse Turn (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing DC  
  This figure uses Bounce Action

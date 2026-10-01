@@ -1,7 +1,6 @@
-<header>Outside Spin (Silver)
----------------------
+# Outside Spin (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing against LOD
 

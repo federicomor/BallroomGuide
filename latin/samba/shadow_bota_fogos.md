@@ -1,7 +1,6 @@
-<header>Shadow Bota Fogos (Bronze)
---------------------------
+# Shadow Bota Fogos (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Shadow Position  
  This figure uses Bounce Action

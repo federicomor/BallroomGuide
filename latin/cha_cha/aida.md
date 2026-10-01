@@ -1,7 +1,6 @@
-<header>Aida (Silver)
--------------
+# Aida (Silver)
 
- </header>[Aida with Rock Ending](#1)  
+[Aida with Rock Ending](#1)  
  [Aida with Switch and Cuban Break Ending](#2)
 
 <a id="1">Aida with Rock Ending</a>

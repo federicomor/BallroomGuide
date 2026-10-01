@@ -1,7 +1,6 @@
-<header>Progressive Side Step (PreBronze)
----------------------------------
+# Progressive Side Step (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

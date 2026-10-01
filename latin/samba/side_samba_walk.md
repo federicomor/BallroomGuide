@@ -1,7 +1,6 @@
-<header>Side Samba Walk (PreBronze)
----------------------------
+# Side Samba Walk (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, Facing LOD  
  This figure uses Bounce Action

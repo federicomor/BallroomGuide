@@ -1,7 +1,6 @@
-<header>Bota Fogos to Promenade &amp; Counter Promenade Position (Bronze)
------------------------------------------------------------------
+# Bota Fogos to Promenade &amp; Counter Promenade Position (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing Wall  
  This figure uses Bounce Action

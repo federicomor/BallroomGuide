@@ -1,14 +1,11 @@
-<header>Three Threes (Gold)
--------------------
+# Three Threes (Gold)
 
 [Three Threes with Closed Ending](#closed)  
  [Three Threes with Open Ending](#open)  
  [Three Threes with Fan Ending](#fan)
+## <a id="closed">Three Threes with Closed Ending</a>
 
- </header> <header><a id="closed">Three Threes with Closed Ending</a>
---------------------------------------------------
-
- </header>Commence in Open Position with L to R Hand Hold
+Commence in Open Position with L to R Hand Hold
 
 ### Man
 
@@ -50,8 +47,8 @@
 |---|---|
 | PreBronze | [Open Basic](open_basic.md); [Progressive Walks Forward](progressive_walks.md); [RF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Hockey Stick](hockey_stick.md); [Closed Hip Twist](closed_hip.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl) |
-| Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
+| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl.md) |
+| Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks.md); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
 
 ### Following Figures
 
@@ -61,10 +58,9 @@
 | Silver | [Spiral](spiral.md); [Rope Spinning](rope_spinning.md) |
 | Gold | [Continuous Hip Twist](continuous_hip_twist.md); [Circular Hip Twist](circular_hip_twist.md) |
 
- <header><a id="open">Three Threes with Open Ending</a>
-----------------------------------------------
+## <a id="open">Three Threes with Open Ending</a>
 
- </header>Commence in Open Position with L to R Hand Hold
+Commence in Open Position with L to R Hand Hold
 
 ### Man
 
@@ -106,8 +102,8 @@
 |---|---|
 | PreBronze | [Open Basic](open_basic.md); [Progressive Walks Forward](progressive_walks.md); [RF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Hockey Stick](hockey_stick.md); [Closed Hip Twist](closed_hip.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl) |
-| Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
+| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl.md) |
+| Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks.md); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
 
 ### Following Figures
 
@@ -115,13 +111,12 @@
 |---|---|
 | PreBronze | [Open Basic](open_basic.md); [Progressive Walks Forward](progressive_walks.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md) |
 | Bronze | [Alemana](alemana.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Curl](curl) |
+| Silver | [Open Hip Twist](open_hip.md); [Curl](curl.md) |
 | Gold | [Three Alemanas](three_alemanas.md); [Three Threes](three_threes.md) |
 
- <header><a id="fan">Three Threes with Fan Ending</a>
---------------------------------------------
+## <a id="fan">Three Threes with Fan Ending</a>
 
- </header>Commence in Open Position with L to R Hand Hold
+Commence in Open Position with L to R Hand Hold
 
 ### Man
 
@@ -163,8 +158,8 @@
 |---|---|
 | PreBronze | [Open Basic](open_basic.md); [Progressive Walks Forward](progressive_walks.md); [RF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Hockey Stick](hockey_stick.md); [Closed Hip Twist](closed_hip.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl) |
-| Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
+| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl.md) |
+| Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md); [Kiki Walks](kiki_walks.md); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
 
 ### Following Figures
 

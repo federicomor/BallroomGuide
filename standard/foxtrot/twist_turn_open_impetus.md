@@ -1,7 +1,6 @@
-<header>Natural Twist Turn with Open Impetus Ending (Gold)
---------------------------------------------------
+# Natural Twist Turn with Open Impetus Ending (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

@@ -2,7 +2,7 @@ International Samba Syllabus
 ----------------------------
 
   
- | Figures ------- | Variations ---------- |
+ | Figures | Variations |
 |---|---|
 |  |
 | ### PreBronze |  |

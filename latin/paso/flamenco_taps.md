@@ -1,10 +1,9 @@
-<header>Flamenco Taps
--------------
+# Flamenco Taps
 
 [Method 1 (Silver)](#1)  
  [Method 2 (Gold)](#2)
 
- </header>Flamenco Taps are danced from a [Spanish Line](spanish_lines.md) in Inverted CPP or Inverted PP without hold. Man and Lady are dancing the same steps on the opposite foot  
+Flamenco Taps are danced from a [Spanish Line](spanish_lines.md) in Inverted CPP or Inverted PP without hold. Man and Lady are dancing the same steps on the opposite foot  
    
  When danced in Inverted CPP, Man commences with LF, and Lady with RF  
  When danced in Inverted PP, Man commences with RF, and Lady with LF  
@@ -12,11 +11,9 @@
  The Spanish Line shape is retained throughout  
    
  The Flamenco Taps commenced with LF are described:
+## <a id="1">Method 1 (Silver)</a>
 
- <header><a id="1">Method 1 (Silver)</a>
--------------------------------
-
- </header> |  |  | **Count** |
+ |  |  | **Count** |
 |---|---|---|
 | 1 | Replace weight fwd to LF, toe turned out (BF) | 1 |
 | 2.3 | Tap RF behind LF twice on toe, R toe behind L heel, toe turned out | 2&amp; |
@@ -24,10 +21,9 @@
 | 5 | Place LF into Spanish Line position | 4 |
 |  | Beat value: 1, 1/2, 1/2, 1, 1 |  |
 
- <header><a id="2">Method 2 (Gold)</a>
------------------------------
+## <a id="2">Method 2 (Gold)</a>
 
- </header> | 1 | Replace weight fwd to LF, toe turned out (BF) | 1 |
+ | 1 | Replace weight fwd to LF, toe turned out (BF) | 1 |
 |---|---|---|
 | 2 | Tap RF behind LF on toe, R toe behind L heel, toe turned out | &amp; |
 | 3 | Extend RF back without weight, toe turned out (IE of T) | 2 |

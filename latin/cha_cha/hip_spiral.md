@@ -1,7 +1,6 @@
-<header>Hip Twist Spiral (Gold)
------------------------
+# Hip Twist Spiral (Gold)
 
- </header>Commence in Closed Position with Closed Hold, toward partner's R side
+Commence in Closed Position with Closed Hold, toward partner's R side
 
 ### Man
 

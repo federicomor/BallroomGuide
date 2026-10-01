@@ -1,7 +1,6 @@
-<header>Chasse from Promenade Position (PreBronze)
-------------------------------------------
+# Chasse from Promenade Position (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 

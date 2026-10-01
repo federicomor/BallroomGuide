@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Cha Cha/Rumba Extended Backward Walk
 
- <header>Cha Cha/Rumba Extended Backward Walk
-------------------------------------
-
- </header>The Lady usually dances this type of Walk when commenced with feet together in a Sit Line, or other Stationary Position such as the commencement of the routine.
+The Lady usually dances this type of Walk when commenced with feet together in a Sit Line, or other Stationary Position such as the commencement of the routine.
 
  | 1 | Commence with all of the muscular blocks of the body in a centred vertical line of balance, with feet together, weight on RF, thigh and toe turned out approximately 1/16 of a turn from the track of movement. | 3&amp; |
 |---|---|---|

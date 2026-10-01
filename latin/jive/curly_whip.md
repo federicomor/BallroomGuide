@@ -1,7 +1,6 @@
-<header>Curly Whip (Gold)
------------------
+# Curly Whip (Gold)
 
- </header>Commence in Closed Position with Closed Hold
+Commence in Closed Position with Closed Hold
 
 ### Man
 

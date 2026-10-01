@@ -2,7 +2,7 @@ International Tango Syllabus
 ----------------------------
 
   
- | Figures ------- | Variations ---------- |
+ | Figures | Variations |
 |---|---|
 |  |  |
 | ### PreBronze |  |

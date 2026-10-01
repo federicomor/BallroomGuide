@@ -1,7 +1,6 @@
-<header>Tipsy to Right (Gold)
----------------------
+# Tipsy to Right (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing DW
 

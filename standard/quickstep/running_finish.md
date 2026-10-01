@@ -1,7 +1,6 @@
-<header>Running Finish (Bronze)
------------------------
+# Running Finish (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing DW
 

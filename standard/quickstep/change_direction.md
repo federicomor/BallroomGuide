@@ -1,7 +1,6 @@
-<header>Change of Direction (Bronze)
-----------------------------
+# Change of Direction (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

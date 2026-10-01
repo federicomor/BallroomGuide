@@ -1,7 +1,6 @@
-<header>Closed Hip Twist (Bronze)
--------------------------
+# Closed Hip Twist (Bronze)
 
- </header>Commence in Closed Position with Closed Hold, toward partner's R side
+Commence in Closed Position with Closed Hold, toward partner's R side
 
 ### Man
 

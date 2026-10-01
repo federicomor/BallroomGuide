@@ -1,7 +1,6 @@
-<header>Open Basic (PreBronze)
-----------------------
+# Open Basic (PreBronze)
 
- </header>Commence in Open Position with Closed Hold
+Commence in Open Position with Closed Hold
 
 ### Man
 

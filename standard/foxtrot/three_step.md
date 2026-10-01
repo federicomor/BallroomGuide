@@ -1,7 +1,6 @@
-<header>Three Step (PreBronze)
-----------------------
+# Three Step (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

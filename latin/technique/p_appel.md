@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# The Appel (PreBronze)
 
- <header>The Appel (PreBronze)
----------------------
-
- </header>This is an action frequently used as the first step of a figure to indicate a change of movement and it depicts the Matador's call to the bull. It is a step in place with a strong lowering action. Although the foot is released from the floor, it should not be lifted up to achieve this action and when placed it must stay firmly on the floor for the remainder of the beat. Foot work is WF (whole foot)  
+This is an action frequently used as the first step of a figure to indicate a change of movement and it depicts the Matador's call to the bull. It is a step in place with a strong lowering action. Although the foot is released from the floor, it should not be lifted up to achieve this action and when placed it must stay firmly on the floor for the remainder of the beat. Foot work is WF (whole foot)  
    
  When a Promenade figure is commenced in Contact Position, the Appel is danced as a 'Slip Appel,' Man and Lady moving the foot slightly back. This will result in a widening of the bold. Footwork is BF (ball flat)
 

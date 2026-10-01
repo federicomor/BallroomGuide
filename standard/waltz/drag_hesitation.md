@@ -1,7 +1,6 @@
-<header>Drag Hesitation (Silver)
-------------------------
+# Drag Hesitation (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing LOD
 

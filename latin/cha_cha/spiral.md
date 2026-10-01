@@ -1,7 +1,6 @@
-<header><a id="spiral">Spiral (Silver)</a>
-----------------------------------
+# <a id="spiral">Spiral (Silver)</a>
 
- </header>Commence in Closed Position with Closed Hold, toward partner's R side
+Commence in Closed Position with Closed Hold, toward partner's R side
 
 ### Man
 

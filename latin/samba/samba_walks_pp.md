@@ -1,10 +1,9 @@
-<header>Samba Walks (PreBronze)
------------------------
+# Samba Walks (PreBronze)
 
 [LF Samba Walk](#lf)  
  [RF Samba Walk](#rf)
 
- </header><a id="lf">LF Samba Walk</a>
+<a id="lf">LF Samba Walk</a>
 ----------------------------
 
 ### Man

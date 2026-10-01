@@ -1,7 +1,6 @@
-<header>Cross Swivel (Gold)
--------------------
+# Cross Swivel (Gold)
 
- </header>Commence in Closed Position, facing DC
+Commence in Closed Position, facing DC
 
  | **Step<span style="color:white">\_</span>\#** | **Steps** | **Turn** | **Alignment** | **Moving** |
 |---|---|---|---|---|

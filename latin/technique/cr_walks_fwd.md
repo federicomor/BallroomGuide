@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Cha Cha/Rumba Forward Walk
 
- <header>Cha Cha/Rumba Forward Walk
---------------------------
-
- </header> | 1 | Commence with all the muscular blocks of the body in a centred vertical line of balance, with weight on RF, toe turned out approximately 1/16 of a turn from the track of movement and leg straight. LF held extended backward, without weight, with thigh and foot turned out as full as the dancer's physique allows, using a slight pressure on inside edge of toe, both legs straight. | 1 &amp; |
+ | 1 | Commence with all the muscular blocks of the body in a centred vertical line of balance, with weight on RF, toe turned out approximately 1/16 of a turn from the track of movement and leg straight. LF held extended backward, without weight, with thigh and foot turned out as full as the dancer's physique allows, using a slight pressure on inside edge of toe, both legs straight. | 1 &amp; |
 |---|---|---|
 | 2 | Commence to settle R shoulder weight, creating a very slight movement of head and body forward, allowing the hips to commence to rotate to the R and the lower rib cage to move to L. This will release pressure from the LF and allow the L knee to commence moving forward. | a |
 | 3 | Continue to settle R shoulder weight, hip rotation to R, and rib cage to L side. LF forward with toe in light contact with the floor and knee flexed, then after the foot has passed under the body, to ball of foot. There will be a gradual increase in pressure of contact on the floor until the heel lowers and the knee straightens, just before the extent of the stride, creating a position of split weight; both knees straight with LF turned out approximately 1/16 to L. | 2 |

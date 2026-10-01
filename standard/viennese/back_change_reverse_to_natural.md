@@ -1,7 +1,6 @@
-<header>Back Change Reverse to Natural (Bronze)
----------------------------------------
+# Back Change Reverse to Natural (Bronze)
 
- </header>### Man
+### Man
 
 Commence backing DW
 

@@ -1,7 +1,6 @@
-<header>Right Foot Closed Change (PreBronze)
-------------------------------------
+# Right Foot Closed Change (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

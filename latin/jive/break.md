@@ -1,7 +1,6 @@
-<header>Break (Gold)
-------------
+# Break (Gold)
 
- </header>Commence in Promenade Position with Closed Hold or Double Hand Hold
+Commence in Promenade Position with Closed Hold or Double Hand Hold
 
 ### Man
 

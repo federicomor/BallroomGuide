@@ -1,7 +1,6 @@
-<header>Stalking Walks, Flicks and Break (Gold)
----------------------------------------
+# Stalking Walks, Flicks and Break (Gold)
 
- </header>Commence in Closed Position with Closed Hold or Double Hand Hold
+Commence in Closed Position with Closed Hold or Double Hand Hold
 
 ### Man
 

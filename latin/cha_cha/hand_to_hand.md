@@ -1,10 +1,9 @@
-<header>Hand to Hand (PreBronze)
-------------------------
+# Hand to Hand (PreBronze)
 
 [Hand to Hand to RSP](#rsp)  
  [Hand to Hand to LSP](#lsp)
 
- </header><a id="rsp">Hand to Hand to RSP</a>
+<a id="rsp">Hand to Hand to RSP</a>
 -----------------------------------
 
 Commence in Closed Position, with R to L hand hold

@@ -1,7 +1,6 @@
-<header>Chugging (Gold)
----------------
+# Chugging (Gold)
 
- </header>### Man
+### Man
 
  | **Step<span style="color:white">\_</span>\#** | **Steps** | **Turn** | **Action** |
 |---|---|---|---|

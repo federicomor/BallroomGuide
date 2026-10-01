@@ -1,7 +1,6 @@
-<header>Back Open Promenade (Silver)
-----------------------------
+# Back Open Promenade (Silver)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 

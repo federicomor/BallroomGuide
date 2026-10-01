@@ -1,7 +1,6 @@
-<header>Left Foot <a id="rtn">Closed Change (PreBronze)</a>
----------------------------------------------------
+# Left Foot <a id="rtn">Closed Change (PreBronze)</a>
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

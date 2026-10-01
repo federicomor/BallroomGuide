@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Cha Cha/Rumba Pressed Forward Walk
 
- <header>Cha Cha/Rumba Pressed Forward Walk
-----------------------------------
-
- </header>Use this type of Forward Walk to end a forward progression in one direction, followed by a very quick turn to a new forward direction. It also provides the possibility of creating the correct shape between partners to provide an intimate visual connection without being too close to the partner, which would make such a connection uncomfortable. It is a requirement on figures, such as step 3 of the Lady's [Closed Hip Twist](../rumba/closed_hip.md).
+Use this type of Forward Walk to end a forward progression in one direction, followed by a very quick turn to a new forward direction. It also provides the possibility of creating the correct shape between partners to provide an intimate visual connection without being too close to the partner, which would make such a connection uncomfortable. It is a requirement on figures, such as step 3 of the Lady's [Closed Hip Twist](../rumba/closed_hip.md).
 
  | 1 | Commence from step 2 of a Lady's Closed Hip Twist with weight on LF | 3&amp; |
 |---|---|---|

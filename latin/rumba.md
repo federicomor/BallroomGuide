@@ -1,4 +1,7 @@
-| Figures ------- | Variations ---------- |
+International Rumba Syllabus
+----------------------------
+
+| Figures | Variations |
 |---|---|
 |  |
 | ### PreBronze |  |

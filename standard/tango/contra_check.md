@@ -1,7 +1,6 @@
-<header>Contra Check (Gold)
--------------------
+# Contra Check (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

@@ -1,7 +1,6 @@
-<header>Overturned Five Step (Gold)
----------------------------
+# Overturned Five Step (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

@@ -1,7 +1,6 @@
-<header>Natural Zig-Zag from Promenade Position (Gold)
-----------------------------------------------
+# Natural Zig-Zag from Promenade Position (Gold)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing DW, body facing Wall
 

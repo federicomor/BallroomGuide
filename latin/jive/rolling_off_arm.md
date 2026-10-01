@@ -1,7 +1,6 @@
-<header>Rolling off the Arm (Silver)
-----------------------------
+# Rolling off the Arm (Silver)
 
- </header>Commence in Open Position with R to L Hand Hold
+Commence in Open Position with R to L Hand Hold
 
 ### Man
 

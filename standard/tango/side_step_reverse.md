@@ -1,7 +1,6 @@
-<header>Progressive Side Step Reverse Turn (Bronze)
--------------------------------------------
+# Progressive Side Step Reverse Turn (Bronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

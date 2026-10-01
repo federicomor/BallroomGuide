@@ -1,7 +1,6 @@
-<header>Left Foot Walk (PreBronze)
---------------------------
+# Left Foot Walk (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

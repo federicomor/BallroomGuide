@@ -1,7 +1,6 @@
-<header>Closed Telemark (Silver)
-------------------------
+# Closed Telemark (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

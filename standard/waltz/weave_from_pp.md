@@ -1,7 +1,6 @@
-<header>Weave from Promenade Position (Silver)
---------------------------------------
+# Weave from Promenade Position (Silver)
 
- </header>### Man
+### Man
 
 Commence in Promenade Position, feet facing LOD, body facing DW
 

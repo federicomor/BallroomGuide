@@ -1,7 +1,6 @@
-<header>Curved Feather to Back Feather &amp; Feather Finish (Gold)
-----------------------------------------------------------
+# Curved Feather to Back Feather &amp; Feather Finish (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing LOD
 

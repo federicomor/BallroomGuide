@@ -1,7 +1,6 @@
-<header>Rope Spinning (Silver)
-----------------------
+# Rope Spinning (Silver)
 
- </header>Commenced in Closed Position with L to R Hand Hold, with the Lady toward the Man's R Side
+Commenced in Closed Position with L to R Hand Hold, with the Lady toward the Man's R Side
 
 ### Man
 
@@ -33,7 +32,7 @@
 |---|---|
 | PreBronze | 1-3 [Progressive Walks Back](progressive_walks.md) |
 | Bronze | [Alemana](alemana.md); [Natural Top](natural_top.md) |
-| Silver | [Rope Spinning](rope_spinning) |
+| Silver | [Rope Spinning](rope_spinning.md) |
 | Gold | [Three Threes](three_threes.md); [Three Alemanas](three_alemanas.md); [Continuous Hip Twist](continuous_hip_twist.md) |
 
 ### Following Figures
@@ -45,7 +44,7 @@
 | Gold | [Continuous Hip Twist](continuous_hip_twist.md); [Circular Hip Twist](circular_hip_twist.md) |
 |  |  |
 | **Ended to Side in Closed Position** | **Man transfers weight to LF on step 5, then on step 6 steps RF to side (Lady LF to side)** |
-| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic); [Alternative Basic](alternative_basic); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic.md); [Alternative Basic](alternative_basic.md); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Fan](fan.md) |
 | Silver | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md) |
 |  |  |

@@ -1,7 +1,6 @@
-<header>Circular Hip Twist
-------------------
+# Circular Hip Twist
 
- </header>Commence in Closed Position with Closed Hold, toward partner's R side
+Commence in Closed Position with Closed Hold, toward partner's R side
 
 ### Man
 
@@ -47,7 +46,7 @@
  | **Commenced in Closed Position toward Partner's R Side** | **As described in the charts above** |
 |---|---|
 | Bronze | [Alemana](alemana.md); [Natural Top](natural_top.md); [Opening Out to R and L](opening_out_LR.md) |
-| Silver | [Rope Spinning](rope_spinning) |
+| Silver | [Rope Spinning](rope_spinning.md) |
 | Gold | [Three Threes](three_threes.md); [Three Alemanas](three_alemanas.md); [Continuous Hip Twist](continuous_hip_twist.md) |
 |  |  |
 | **Commenced in Shadow Position** | **Lady omits the Fwd Walk Turning before step 1** |
@@ -63,7 +62,7 @@
 | **Ended in Open Position** | **Man turns 1/4 to L between steps 11-12 and steps RF fwd on 12** |
 | PreBronze | [Open Basic](open_basic.md); [Progressive Walks Forward](progressive_walks.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md) |
 | Bronze | [Alemana](alemana.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Curl](curl) |
+| Silver | [Open Hip Twist](open_hip.md); [Curl](curl.md) |
 | Gold | [Three Alemanas](three_alemanas.md); [Three Threes](three_threes.md) |
 |  |  |
 | **Ended in Open CPP** | **Man and Lady turn an additional 1/8 to L between steps 11-12, stepping diag fwd on step 12** |

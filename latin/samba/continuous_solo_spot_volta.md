@@ -1,10 +1,9 @@
-<header>Continuous Solo Spot Voltas (Bronze)
-------------------------------------
+# Continuous Solo Spot Voltas (Bronze)
 
 [LF Continuous Solo Spot Volta](#left)  
  [RF Continuous Solo Spot Volta](#right)
 
- </header><a id="left">LF Continuous Solo Spot Volta</a>
+<a id="left">LF Continuous Solo Spot Volta</a>
 ----------------------------------------------
 
 ### Man

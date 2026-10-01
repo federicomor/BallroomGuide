@@ -1,13 +1,10 @@
-<header>Cuban Breaks (Silver)
----------------------
+# Cuban Breaks (Silver)
 
 [LF Cuban Break](#lf)  
  [RF Cuban Break](#rf)
+## <a id="lf">LF Cuban Break</a>
 
- </header> <header><a id="lf">LF Cuban Break</a>
------------------------------
-
- </header>Commence in Open CPP with L to R hand hold
+Commence in Open CPP with L to R hand hold
 
 ### Man
 
@@ -72,10 +69,9 @@
 | Bronze | [Three Cha Chas in RSP](three_cha_chas_in_RSP_LSP.md) (from step 4); [Closed Hip Twist](closed_hip.md) (from step 6) |
 | Silver | [RF Cuban Break](cuban_breaks.md); [Split Cuban Break commenced with RF](cuban_breaks.md) |
 
- <header><a id="rf">RF Cuban Break</a>
------------------------------
+## <a id="rf">RF Cuban Break</a>
 
- </header>### Man
+### Man
 
  | **Step<span style="color:white">\_</span>\#** | **Count** | **Steps** | **Position** | **Turn** |
 |---|---|---|---|---|

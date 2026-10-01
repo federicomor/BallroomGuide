@@ -1,10 +1,9 @@
-<header> <a id="closedbasic">Three Cha Chas Forward &amp; Back (PreBronze)
----------------------------------------------
+# <a id="closedbasic">Three Cha Chas Forward &amp; Back (PreBronze)
 
 </a>[Three Cha Chas Forward](#fwd)  
  [Three Cha Chas Back](#back)
 
- </header><a id="fwd">Three Cha Chas Forward</a>
+<a id="fwd">Three Cha Chas Forward</a>
 --------------------------------------
 
 Commence in Open Position with L to R Hand Hold

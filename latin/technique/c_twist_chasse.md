@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Twist Chasse (Silver)
 
- <header>Twist Chasse (Silver)
----------------------
-
- </header> |  |  | Count |
+ |  |  | Count |
 |---|---|---|
 | 1 | RF forward, [Pressed Forward Walk](cr_pressed__fwd_walk.md), having turned 1/4 to left toward the end of the preceding beat of music | 4 |
 | 2 | Turn 1/4 to right on RF and close LF to RF. Knees relaxed, hips central | &amp; |

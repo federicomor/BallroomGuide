@@ -1,7 +1,6 @@
-<header>Forward Lock (PreBronze)
-------------------------
+# Forward Lock (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

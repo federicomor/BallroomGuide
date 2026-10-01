@@ -1,10 +1,9 @@
-<header>Stationary Samba Walks (PreBronze)
-----------------------------------
+# Stationary Samba Walks (PreBronze)
 
 [LF Stationary Samba Walk](#lf)  
  [RF Stationary Samba Walk](#rf)
 
- </header><a id="lf">LF Stationary Samba Walk</a>
+<a id="lf">LF Stationary Samba Walk</a>
 ---------------------------------------
 
 ### Man

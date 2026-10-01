@@ -1,7 +1,6 @@
-<header>Hockey Stick (Bronze)
----------------------
+# Hockey Stick (Bronze)
 
- </header>Commence in Fan Position
+Commence in Fan Position
 
 ### Man
 

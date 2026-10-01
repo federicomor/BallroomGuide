@@ -1,10 +1,9 @@
-<header> <a id="closedbasic">Three Cha Chas in RSP and LSP
------------------------------
+# <a id="closedbasic">Three Cha Chas in RSP and LSP
 
 </a>[Three Cha Chas in RSP](#rsp)  
  [Three Cha Chas in LSP](#lsp)
 
- </header><a id="rsp">Three Cha Chas in RSP (Bronze)
+<a id="rsp">Three Cha Chas in RSP (Bronze)
 ------------------------------
 
 </a>Commence in RSP with R to L Hand Hold

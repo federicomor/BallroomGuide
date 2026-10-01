@@ -1,7 +1,6 @@
-<header>Turning Lock (Silver)
----------------------
+# Turning Lock (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, backing DC
 

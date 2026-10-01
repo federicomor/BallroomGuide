@@ -1,7 +1,6 @@
-<header>Natural Pivot Turn (PreBronze)
-------------------------------
+# Natural Pivot Turn (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

@@ -1,13 +1,12 @@
-<header>Underarm Turns (PreBronze)
---------------------------
+# Underarm Turns (PreBronze)
 
 [Underarm Turn to Left](#left)  
  [Underarm Turn to Right](#right)
+## <a id="left">Underarm Turn to Left
 
- </header> <header> <a id="left">Underarm Turn to Left
----------------------
+</a>
 
-</a> </header>Commence in CPP, with L to R hand hold
+Commence in CPP, with L to R hand hold
 
 ### Man
 
@@ -50,10 +49,11 @@
 | Bronze | [Three Cha Chas in RSP](three_cha_chas_in_RSP_LSP.md) (from step 4); [Closed Hip Twist](closed_hip.md) (from step 6) |
 | Silver | [RF Cuban Break](cuban_breaks.md); [Split Cuban Break commenced with RF](cuban_breaks.md) |
 
- <header> <a id="right">Underarm Turn to Right
-----------------------
+## <a id="right">Underarm Turn to Right
 
-</a> </header>Commence in Closed Position, with L to R hand hold
+</a>
+
+Commence in Closed Position, with L to R hand hold
 
 ### Man
 

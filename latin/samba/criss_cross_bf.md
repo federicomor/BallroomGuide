@@ -1,7 +1,6 @@
-<header>Criss Cross Bota Fogos (PreBronze)
-----------------------------------
+# Criss Cross Bota Fogos (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Open Promenade Position with L to R hand hold, facing DW  
  This figure uses Bounce Action

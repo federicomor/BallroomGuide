@@ -1,7 +1,6 @@
-<header>Four Step Change (Silver)
--------------------------
+# Four Step Change (Silver)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

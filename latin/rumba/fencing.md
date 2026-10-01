@@ -1,15 +1,12 @@
-<header>Fencing (Gold)
---------------
+# Fencing (Gold)
 
- </header>[Fencing](#1)  
+[Fencing](#1)  
  [Fencing with Spin Ending](#2)  
  [Fencing with Man's Spin Ending](#3)  
  [Fencing with Lady's Spin Ending](#4)
+## <a id="1">Fencing</a>
 
- <header><a id="1">Fencing</a>
----------------------
-
- </header>Commence in Fan Position with L to R Hand Hold
+Commence in Fan Position with L to R Hand Hold
 
 ### Man
 
@@ -33,10 +30,9 @@
 | 5 | 3 | Transfer weight to RF | Open PP |  |
 | 6 | 41 | LF to side | Closed | 1/8 to L between 5-6 |
 
- <header><a id="2">Fencing with Spin Ending</a>
---------------------------------------
+## <a id="2">Fencing with Spin Ending</a>
 
- </header>Commence in Fan Position with L to R Hand Hold
+Commence in Fan Position with L to R Hand Hold
 
 ### Man
 
@@ -60,10 +56,9 @@
 | 5 | 3 | Transfer weight to RF | Open PP |  |
 | 6 | 41 | LF to side | Closed | 1 and 1/8 to L between 5-6 |
 
- <header><a id="3">Fencing with Lady's Spin Ending</a>
----------------------------------------------
+## <a id="3">Fencing with Lady's Spin Ending</a>
 
- </header>Commence in Fan Position with L to R Hand Hold
+Commence in Fan Position with L to R Hand Hold
 
 ### Man
 
@@ -87,10 +82,9 @@
 | 5 | 3 | Transfer weight to RF | Open PP |  |
 | 6 | 41 | LF to side, turning underarm | Closed | 1 and 1/8 to L between 5-6 |
 
- <header><a id="4">Fencing with Man's Spin Ending</a>
---------------------------------------------
+## <a id="4">Fencing with Man's Spin Ending</a>
 
- </header>Commence in Fan Position with L to R Hand Hold
+Commence in Fan Position with L to R Hand Hold
 
 ### Man
 
@@ -129,14 +123,14 @@
  | **Commenced in Fan Position** | **As described in the charts above** |
 |---|---|
 | Bronze | [Fan](fan.md); [Closed Hip Twist](closed_hip.md) |
-| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl) |
-| Gold | [Kiki Walks](kiki_walks); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
+| Silver | [Open Hip Twist](open_hip.md); [Spiral](spiral.md); [Curl](curl.md) |
+| Gold | [Kiki Walks](kiki_walks.md); [Three Threes](three_threes.md); [Circular Hip Twist](circular_hip_twist.md) |
 
 ### Following Figures
 
  | **Ended in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic); [Alternative Basic](alternative_basic); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | [Basic in Place](alternative_basic.md); [Closed Basic](closed_basic.md); [Alternative Basic](alternative_basic.md); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Fan](fan.md) |
 | Silver | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md) |
 |  |  |

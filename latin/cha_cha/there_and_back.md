@@ -1,7 +1,6 @@
-<header>There and Back (PreBronze)
---------------------------
+# There and Back (PreBronze)
 
- </header>Commence in Closed Position
+Commence in Closed Position
 
 ### Man
 

@@ -1,7 +1,6 @@
-<header>Feather Step (PreBronze)
-------------------------
+# Feather Step (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

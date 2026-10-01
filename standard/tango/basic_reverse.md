@@ -1,7 +1,6 @@
-<header>Basic Reverse Turn (Gold)
--------------------------
+# Basic Reverse Turn (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DC
 

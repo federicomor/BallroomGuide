@@ -1,10 +1,9 @@
-<header>Foot Change 2: Shadow Position to Closed Position (Bronze)
-----------------------------------------------------------
+# Foot Change 2: Shadow Position to Closed Position (Bronze)
 
 [Foot Change 2 commenced with weight on RF](#right)  
  [Foot Change 2 commenced with weight on LF](#left)
 
- </header><a id="right">Foot Change 2 Commenced with Weight on RF</a>
+<a id="right">Foot Change 2 Commenced with Weight on RF</a>
 -----------------------------------------------------------
 
 ### Man

@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Cha Cha/Rumba Checked Forward Walk
 
- <header>Cha Cha/Rumba Checked Forward Walk
-----------------------------------
-
- </header>Use this type of Forward Walk to end a forward progression, followed by weight transference backward. It is a requirement on figures such as step 1 of a Man's Basic.
+Use this type of Forward Walk to end a forward progression, followed by weight transference backward. It is a requirement on figures such as step 1 of a Man's Basic.
 
  | 1-2 | Dance 1-2 of a [Forward Walk](cr_walks_fwd.md) | 4 1 &amp; a |
 |---|---|---|

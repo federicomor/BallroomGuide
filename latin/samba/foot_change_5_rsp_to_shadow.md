@@ -1,7 +1,6 @@
-<header>Foot Change 5: RSP to Shadow Position (Silver)
-----------------------------------------------
+# Foot Change 5: RSP to Shadow Position (Silver)
 
- </header>### Man
+### Man
 
 Commence in RSP with R to L Hand Hold, Facing LOD  
  This figure uses Bounce Action

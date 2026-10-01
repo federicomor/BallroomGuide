@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Cha Cha/Rumba Forward Walk Turning
 
- <header>Cha Cha/Rumba Forward Walk Turning
-----------------------------------
-
- </header> | 1 | Use the technique of a RF [Forward Walk](p_walks_fwd.md), except the R leg will move forward i. Achieve full weight as described for the Forward Walk, and body in a vertical line of balance. | a 3 &amp; |
+ | 1 | Use the technique of a RF [Forward Walk](p_walks_fwd.md), except the R leg will move forward i. Achieve full weight as described for the Forward Walk, and body in a vertical line of balance. | a 3 &amp; |
 |---|---|---|
 | 2 | Slightly settle R shoulder weight, which will allow the head and body weight to move very slightly forward. Then quickly turn 3/8 to L of the centre line of the body on RF, with LF remaining in place with knee straight and slight pressure on the outside edge of the L toe to end as described for a [Backward Walk](p_walks_bwd.md). Both feet are turned out by 1/16, with knees straight. The Body remains in the vertical line of balance. Then, continue to settle R shoulder weight, hip rotation to R and lower rib cage to move to L. This releases the pressure from the LF and allows the LF to commence to move backward or to another required direction. | a |
 

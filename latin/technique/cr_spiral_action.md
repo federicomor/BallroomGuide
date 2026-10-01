@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Cha Cha / Rumba Spiral Action
 
- <header>Cha Cha / Rumba Spiral Action
------------------------------
-
- </header>The following is the description of the Lady's Spiral Action, turning to L, which commences from step 3 of the syllabus figure named [The Spiral](../rumba/spiral.md). However, the action of a Spiral Action may be danced from many other positions.
+The following is the description of the Lady's Spiral Action, turning to L, which commences from step 3 of the syllabus figure named [The Spiral](../rumba/spiral.md). However, the action of a Spiral Action may be danced from many other positions.
 
  |  |  | Count |
 |---|---|---|

@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Kick Ball Change (Silver)
 
- <header>Kick Ball Change (Silver)
--------------------------
-
- </header>The **Kick Ball Change**, [Point Ball Change](j_point_ball_change.md), or [Hesitation Ball Change](j_hesitation_ball_change.md) may be substituted for steps 1-2 of the [Link](../jive/link.md), or any figure with a Rock Step Action in Open Position
+The **Kick Ball Change**, [Point Ball Change](j_point_ball_change.md), or [Hesitation Ball Change](j_hesitation_ball_change.md) may be substituted for steps 1-2 of the [Link](../jive/link.md), or any figure with a Rock Step Action in Open Position
 
 ### Man
 

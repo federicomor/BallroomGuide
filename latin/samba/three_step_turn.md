@@ -1,7 +1,6 @@
-<header>Three Step Turn (Gold)
-----------------------
+# Three Step Turn (Gold)
 
- </header>### Man
+### Man
 
 Commence in Open PP with R hand on Lady's L Shoulderblade, Facing DW  
  This figure uses Bounce Action

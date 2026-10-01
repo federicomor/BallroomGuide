@@ -1,7 +1,6 @@
-<header>Reverse Top (Silver)
---------------------
+# Reverse Top (Silver)
 
- </header>Commence in Contact Position with Closed Hold
+Commence in Contact Position with Closed Hold
 
 ### Man
 
@@ -38,10 +37,10 @@
 
  | **Commenced in Contact Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | 1-3 [Closed Basic](closed_basic); 1-3 [Alternative Basic](alternative_basic); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Side Steps to L commenced with LF](side_step.md) |
+| PreBronze | 1-3 [Closed Basic](closed_basic.md); 1-3 [Alternative Basic](alternative_basic.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Side Steps to L commenced with LF](side_step.md) |
 |  |  |
 | **Preceding Step 4** | **Commence the Reverse Top from Step 4** |
-| PreBronze | [Closed Basic](closed_basic); [Alternative Basic](alternative_basic); [Side Steps to R commenced with RF](side_step.md) |
+| PreBronze | [Closed Basic](closed_basic.md); [Alternative Basic](alternative_basic.md); [Side Steps to R commenced with RF](side_step.md) |
 | Bronze | [Closed Hip Twist](closed_hip.md) |
 | Silver | [Open Hip Twist](open_hip.md); [Reverse Top](reverse_top.md); [Spiral](spiral.md); [Curl](curl.md) |
 | Gold | [Circular Hip Twist](circular_hip_twist.md) |
@@ -50,7 +49,7 @@
 
  | **Ended in Closed Position** | **As described in the charts above** |
 |---|---|
-| PreBronze | [Basic in Place](basic_in_place.md); [Closed Basic](closed_basic); [Alternative Basic](alternative_basic); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
+| PreBronze | [Basic in Place](basic_in_place.md); [Closed Basic](closed_basic.md); [Alternative Basic](alternative_basic.md); [LF Cucaracha](cucaracha.md); [L Side Shoulder to Shoulder](shoulder_to_shoulder.md); [Hand to Hand to RSP](hand_to_hand.md); [Side Steps to L commenced with LF](side_step.md); [Side Steps to R commenced with LF](side_step.md); [LF Cuban Rock](cuban_rocks.md) |
 | Bronze | [Fan](fan.md) |
 | Gold | [LF Syncopated Cuban Rock](syncopated_cuban_rock.md) |
 |  |  |

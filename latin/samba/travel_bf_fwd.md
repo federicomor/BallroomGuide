@@ -1,7 +1,6 @@
-<header>Travelling Bota Fogos Forward (PreBronze)
------------------------------------------
+# Travelling Bota Fogos Forward (PreBronze)
 
- </header>### Man
+### Man
 
 Commence in Closed Position with Closed Hold, Facing LOD  
  This figure uses Bounce Action

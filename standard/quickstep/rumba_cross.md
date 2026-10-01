@@ -1,7 +1,6 @@
-<header>Rumba Cross (Gold)
-------------------
+# Rumba Cross (Gold)
 
- </header>### Man
+### Man
 
 Commence in Closed Position, facing DW
 

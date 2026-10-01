@@ -1,10 +1,9 @@
-<header>Side Basic (PreBronze)
-----------------------
+# Side Basic (PreBronze)
 
-[Side Basic to Left](left)  
- [Side Basic to Right](right)
+[Side Basic to Left](#left)  
+ [Side Basic to Right](#right)
 
- </header><a id="left">Side Basic to Left</a>
+<a id="left">Side Basic to Left</a>
 -----------------------------------
 
 ### Man

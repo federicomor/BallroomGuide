@@ -1,7 +1,6 @@
-<header>Outside Swivel (Silver)
------------------------
+# Outside Swivel (Silver)
 
- </header>### Man
+### Man
 
 Commence in Outside Partner Position, feet facing DW, body facing Wall
 

@@ -1,10 +1,9 @@
-<header>Roundabout (Gold)
------------------
+# Roundabout (Gold)
 
 [Roundabout to Right](#right)  
  [Roundabout to Left](#left)
 
- </header><a id="right">Roundabout to Right</a>
+<a id="right">Roundabout to Right</a>
 -------------------------------------
 
 ### Man

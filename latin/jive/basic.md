@@ -1,7 +1,6 @@
-<header>Basic in Place (PreBronze)
---------------------------
+# Basic in Place (PreBronze)
 
- </header>Commence in Closed Position with Closed Hold
+Commence in Closed Position with Closed Hold
 
 ### Man
 

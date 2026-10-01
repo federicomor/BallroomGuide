@@ -1,9 +1,6 @@
-### [ Back to the Technique Page](../technique.md)
+# Forward and Backward Runs (PreBronze)
 
- <header>Forward and Backward Runs (PreBronze)
--------------------------------------
-
- </header>These are three small steps forward or back and are part of the [There and Back](../cha_cha/there_and_back.md) and [Sweetheart](../cha_cha/sweetheart.md)  
+These are three small steps forward or back and are part of the [There and Back](../cha_cha/there_and_back.md) and [Sweetheart](../cha_cha/sweetheart.md)  
    
  Backward Runs may be used in place of 3-5 of [Open Basic](../cha_cha/open_basic.md), and Forward Runs in place of 8-10 (Lady normal opposite)  
    

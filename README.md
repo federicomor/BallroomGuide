@@ -2,7 +2,7 @@
 
 This repository contains a list of many available dance moves for the ballroom and latin dance styles.
 
-[https://ballroomguide.github.io/BallroomGuide/](https://ballroomguide.github.io/BallroomGuide/)
+[https://dance.djurredeboer.nl/](https://dance.djurredeboer.nl/)
 
 ## Ballroom/Standard dances
 
@@ -31,6 +31,5 @@ Hey do you see something wrong or do you want to add some note somewhere feel fr
 
 # Improvements in the future
 
- - Make available on a website
  - Music lists
  - Calendar of all dance events
