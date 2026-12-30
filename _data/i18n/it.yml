@@ -50,7 +50,7 @@ home:
   basics: Basi
   reference: Riferimento
   glossary_title: Come leggere uno schema
-  glossary_intro: Gli schemi usano le abbreviazioni in uso nelle scuole italiane. Tra parentesi trovi la sigla inglese corrispondente.
+  glossary_intro: Gli schemi usano le abbreviazioni in uso nelle scuole italiane. Queste sono le più frequenti.
   contribute_title: Scritta da ballerini, per ballerini
   contribute_text: La guida è open source. Se uno schema contiene un errore, o hai una nota che ti ha aiutato a imparare una figura, apri una pull request o lascia un commento.
   contribute_button: Contribuisci su GitHub
@@ -66,17 +66,17 @@ dances:
   paso: {name: Paso Doble, tagline: Una marcia spagnola con la drammaticità della corrida.}
   jive: {name: Jive, tagline: "Calci, flick e uno swing rimbalzante."}
 glossary:
-  - [LdB, "Linea di Ballo, in senso antiorario intorno alla sala (LOD)"]
-  - [DP / DC, Diagonale Parete / Diagonale Centro (DW / DC)]
-  - [Fronte / Spalle, Rivolti verso / di spalle a (Facing / Backing)]
+  - [LdB, "Linea di Ballo, in senso antiorario intorno alla sala"]
+  - [DP / DC, Diagonale Parete / Diagonale Centro]
+  - [Fronte / Spalle, Rivolti verso / di spalle a]
   - [PP / CPP, Posizione / Contro Posizione di Promenade]
-  - [MCC, Movimento Contrario del Corpo (CBM)]
-  - [PMCC, Posizione di Movimento Contrario del Corpo (CBMP)]
-  - [Fp, Fuori partner (OP)]
-  - [Dx / Sx, "Piede destro / sinistro, con la maiuscola (RF / LF)"]
-  - [dx / sx, "Direzione destra / sinistra, con la minuscola (R / L)"]
-  - ["Ta, Pu, Pi", "Tacco, Punta, Pianta (H, T, B); es. TaPu = tacco poi punta (HT)"]
-  - [Bi / Be, Bordo interno / esterno del piede (i/e / o/e)]
-  - [SEP, Senza Elevazione del Piede (NFR)]
-  - [a fine 3, Al termine del passo 3 (e/o 3)]
+  - [MCC, Movimento Contrario del Corpo]
+  - [PMCC, Posizione di Movimento Contrario del Corpo]
+  - [Fp, Fuori partner]
+  - [Dx / Sx, "Piede destro / sinistro, con la maiuscola"]
+  - [dx / sx, "Direzione destra / sinistra, con la minuscola"]
+  - ["Ta, Pu, Pi", "Tacco, Punta, Pianta; es. TaPu = tacco poi punta"]
+  - [Bi / Be, Bordo interno / esterno del piede]
+  - [SEP, Senza Elevazione del Piede]
+  - [a fine 3, Al termine del passo 3]
   - [S / Q, "Slow, lento / Quick, veloce"]
