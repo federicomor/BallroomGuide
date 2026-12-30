@@ -1,0 +1,9 @@
+# Site languages. The first one is the default and lives at the root of the site.
+# Every other language lives in a folder named like its code, which is also its
+# URL prefix (it/ -> /it/). See translations/README.md to add one.
+- code: en
+  name: English
+  prefix: ""
+- code: it
+  name: Italiano
+  prefix: "it/"

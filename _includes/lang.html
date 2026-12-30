@@ -1,0 +1,13 @@
+{%- comment -%}
+Sets the language of the current page:
+  lang         language code             t            its interface texts
+  lang_prefix  its folder, e.g. "it/"    default_lang the default language
+  lang_pages   its pages, only set here if it is not the default language,
+               because filtering all pages on every page is slow
+{%- endcomment -%}
+{%- assign default_lang = site.data.languages[0].code -%}
+{%- assign lang = page.lang | default: default_lang -%}
+{%- assign language = site.data.languages | where: "code", lang | first -%}
+{%- assign lang_prefix = language.prefix -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- if lang != default_lang -%}{%- assign lang_pages = site.pages | where: "lang", lang -%}{%- endif -%}

@@ -1,0 +1,67 @@
+site_description: Step charts for the syllabus figures of the ten International Style ballroom and latin dances, from PreBronze to Gold.
+home_title: Ballroom & Latin step charts
+syllabus: "%s syllabus"
+levels: [PreBronze, Bronze, Silver, Gold]
+sections:
+  standard:
+    name: Standard
+    intro: The five ballroom dances, danced in closed hold travelling around the floor.
+    technique: Standard technique
+    technique_page: Standard Technique
+    technique_text: Shared technique for the standard dances.
+  latin:
+    name: Latin
+    intro: The five latin dances, with open and closed positions and a lot of hip action.
+    technique: Latin technique
+    technique_page: Latin Technique
+    technique_text: Walks, chasses, locks and actions shared across the latin dances.
+nav:
+  dances: Dances
+  technique: Technique
+  language: Language
+  breadcrumb: Breadcrumb
+  home: Home
+dance:
+  style: International Style
+  time: Time
+  tempo: Tempo
+  bars: bars/min
+  figures: Figures
+  figures_count: figures
+all_figures: "← All %s figures"
+all_topics: "← All %s topics"
+footer:
+  about: "%s is an open, community-maintained reference for International Style ballroom and latin dancing."
+  mistake: Spotted a mistake?
+  edit: Suggest an edit on GitHub
+home:
+  eyebrow: International Style · Standard & Latin
+  heading: Every figure,<br><em>step by step.</em>
+  lede: Step charts for the syllabus figures of all ten International Style dances, from PreBronze to Gold. Footwork, alignment, timing, rise and fall, and which figures can come before and after each one.
+  search: Search figures
+  placeholder: Search a figure, e.g. Natural Turn
+  no_match: No figures match
+  dances: Dances
+  figures: Figures
+  levels: Levels
+  levels_range: PreBronze to Gold
+  basics: Basics
+  reference: Reference
+  glossary_title: Reading a step chart
+  glossary_intro: The charts use the standard teaching abbreviations. These are the ones you will see most.
+  contribute_title: Written by dancers, for dancers
+  contribute_text: The guide is open source. If a chart has a mistake, or you have a note that helped you learn a figure, open a pull request or leave a comment.
+  contribute_button: Contribute on GitHub
+glossary:
+  - [LOD, "Line of Dance, anticlockwise around the room"]
+  - [DW / DC, Diagonal to Wall / Diagonal to Centre]
+  - [PP / CPP, Promenade / Counter Promenade Position]
+  - [CBM, Contrary Body Movement]
+  - [CBMP, Contrary Body Movement Position]
+  - [OP, Outside Partner]
+  - [RF / LF, Right Foot / Left Foot]
+  - ["H, T, B, F", "Heel, Toe, Ball, Flat (e.g. HT, TH, BF)"]
+  - [NFR, No Foot Rise]
+  - [RSP / LSP, Right / Left Side Position]
+  - [Com / Cont, Commence / Continue]
+  - [e/o, End of (e.g. lower e/o 3)]

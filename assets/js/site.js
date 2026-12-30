@@ -1,16 +1,20 @@
 (function () {
   var LEVELS = ["prebronze", "bronze", "silver", "gold"];
 
+  // Level names in the language of the page, in the same order as LEVELS
+  var names = (document.body.dataset.levels || "PreBronze,Bronze,Silver,Gold").split(",");
+
   function levelClass(text) {
-    var key = text.toLowerCase().replace(/[^a-z]/g, "");
-    return LEVELS.indexOf(key) > -1 ? "level-" + key : null;
+    var i = names.indexOf(text.trim());
+    return i > -1 ? "level-" + LEVELS[i] : null;
   }
 
   var content = document.querySelector(".content");
   if (content) {
     // "Natural Turn (PreBronze)" -> title plus level badge
+    var levelSuffix = new RegExp("^(.*?)\\s*\\((" + names.join("|") + ")\\)\\s*$");
     content.querySelectorAll("h1, h2").forEach(function (h) {
-      var m = h.innerHTML.match(/^(.*?)\s*\((PreBronze|Bronze|Silver|Gold)\)\s*$/);
+      var m = h.innerHTML.match(levelSuffix);
       if (m) h.innerHTML = m[1] + ' <span class="level ' + levelClass(m[2]) + '">' + m[2] + "</span>";
     });
 
@@ -68,7 +72,7 @@
       ? hits.map(function (f) {
           return '<li><a href="' + f.u + '"><span>' + f.t.replace(/</g, "&lt;") + "</span><small>" + f.d + "</small></a></li>";
         }).join("")
-      : '<li class="empty">No figures match “' + input.value.replace(/</g, "&lt;") + "”</li>";
+      : '<li class="empty">' + list.dataset.empty + ' “' + input.value.replace(/</g, "&lt;") + "”</li>";
     list.hidden = false;
   }
 

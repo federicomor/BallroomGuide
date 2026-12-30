@@ -1,0 +1,12 @@
+{%- comment -%}
+Sets figs to the figure pages of a dance (section, slug), using the default
+language if the dance is not translated yet. Needs lang.html.
+{%- endcomment -%}
+{%- unless lang_pages -%}{%- assign lang_pages = site.pages | where: "lang", lang -%}{%- endunless -%}
+{%- assign figs_prefix = lang_prefix | append: include.section | append: "/" | append: include.slug | append: "/" -%}
+{%- assign figs = lang_pages | where_exp: "p", "p.path contains figs_prefix" -%}
+{%- if figs.size == 0 -%}
+  {%- unless default_pages -%}{%- assign default_pages = site.pages | where: "lang", default_lang -%}{%- endunless -%}
+  {%- assign figs_prefix = include.section | append: "/" | append: include.slug | append: "/" -%}
+  {%- assign figs = default_pages | where_exp: "p", "p.path contains figs_prefix" -%}
+{%- endif -%}

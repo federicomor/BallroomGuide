@@ -1,0 +1,82 @@
+site_description: Schemi dei passi per le figure dei dieci balli Standard e Latini dell'International Style, dal Prebronzo all'Oro.
+home_title: Schemi dei passi per balli Standard e Latini
+syllabus: "Programma %s"
+levels: [Prebronzo, Bronzo, Argento, Oro]
+# Shown next to links that lead to a page not translated yet
+untranslated: in inglese
+sections:
+  standard:
+    name: Standard
+    intro: I cinque balli da sala, danzati in presa chiusa avanzando lungo la pista.
+    technique: Tecnica Standard
+    technique_page: Tecnica Standard
+    technique_text: Tecnica comune ai balli Standard.
+  latin:
+    name: Latini
+    intro: I cinque balli latini, con posizioni aperte e chiuse e molta azione delle anche.
+    technique: Tecnica Latini
+    technique_page: Tecnica Latini
+    technique_text: Camminate, chassé, lock e azioni comuni ai balli latini.
+nav:
+  dances: Balli
+  technique: Tecnica
+  language: Lingua
+  breadcrumb: Percorso di navigazione
+  home: Home
+dance:
+  style: International Style
+  time: Tempo
+  tempo: Velocità
+  bars: battute/min
+  figures: Figure
+  figures_count: figure
+all_figures: "← Tutte le figure: %s"
+all_topics: "← Tutti gli argomenti: %s"
+footer:
+  about: "%s è una guida aperta, curata dalla comunità, ai balli Standard e Latini dell'International Style."
+  mistake: Hai trovato un errore?
+  edit: Proponi una correzione su GitHub
+home:
+  eyebrow: International Style · Standard e Latini
+  heading: Ogni figura,<br><em>passo dopo passo.</em>
+  lede: Schemi dei passi per le figure di tutti e dieci i balli dell'International Style, dal Prebronzo all'Oro. Lavoro dei piedi, allineamento, tempo, elevazione e abbassamento, e quali figure possono precedere e seguire ciascuna.
+  search: Cerca una figura
+  placeholder: Cerca una figura, es. Natural Turn
+  no_match: Nessuna figura corrisponde a
+  dances: Balli
+  figures: Figure
+  levels: Livelli
+  levels_range: Dal Prebronzo all'Oro
+  basics: Basi
+  reference: Riferimento
+  glossary_title: Come leggere uno schema
+  glossary_intro: Gli schemi usano le abbreviazioni in uso nelle scuole italiane. Tra parentesi trovi la sigla inglese corrispondente.
+  contribute_title: Scritta da ballerini, per ballerini
+  contribute_text: La guida è open source. Se uno schema contiene un errore, o hai una nota che ti ha aiutato a imparare una figura, apri una pull request o lascia un commento.
+  contribute_button: Contribuisci su GitHub
+dances:
+  waltz: {name: Valzer Lento, tagline: "Elevazione e abbassamento, slancio e inclinazione, in tre quarti."}
+  tango: {name: Tango, tagline: "Azione in staccato, piedi piatti e nessuna elevazione."}
+  viennese: {name: Valzer Viennese, tagline: Rotazione veloce e continua intorno alla pista.}
+  foxtrot: {name: Slow Foxtrot, tagline: "Movimento lungo, fluido e progressivo."}
+  quickstep: {name: Quickstep, tagline: "Leggero e veloce, con corse, saltelli e lock."}
+  cha_cha: {name: Cha Cha Cha, tagline: "Chassé incisivi sul quattro-e-uno."}
+  samba: {name: Samba, tagline: Azione di rimbalzo e ritmo brasiliano.}
+  rumba: {name: Rumba, tagline: Camminate lente con azione continua delle anche.}
+  paso: {name: Paso Doble, tagline: Una marcia spagnola con la drammaticità della corrida.}
+  jive: {name: Jive, tagline: "Calci, flick e uno swing rimbalzante."}
+glossary:
+  - [LdB, "Linea di Ballo, in senso antiorario intorno alla sala (LOD)"]
+  - [DP / DC, Diagonale Parete / Diagonale Centro (DW / DC)]
+  - [Fronte / Spalle, Rivolti verso / di spalle a (Facing / Backing)]
+  - [PP / CPP, Posizione / Contro Posizione di Promenade]
+  - [MCC, Movimento Contrario del Corpo (CBM)]
+  - [PMCC, Posizione di Movimento Contrario del Corpo (CBMP)]
+  - [Fp, Fuori partner (OP)]
+  - [Dx / Sx, "Piede destro / sinistro, con la maiuscola (RF / LF)"]
+  - [dx / sx, "Direzione destra / sinistra, con la minuscola (R / L)"]
+  - ["Ta, Pu, Pi", "Tacco, Punta, Pianta (H, T, B); es. TaPu = tacco poi punta (HT)"]
+  - [Bi / Be, Bordo interno / esterno del piede (i/e / o/e)]
+  - [SEP, Senza Elevazione del Piede (NFR)]
+  - [a fine 3, Al termine del passo 3 (e/o 3)]
+  - [S / Q, "Slow, lento / Quick, veloce"]

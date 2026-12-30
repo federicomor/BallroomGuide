@@ -1,0 +1,13 @@
+{%- comment -%}
+Sets link_url to the page of a dance (section, slug). If it is not translated
+yet, links to the default language and sets link_fallback. Needs lang.html.
+{%- endcomment -%}
+{%- assign link_path = include.section | append: "/" | append: include.slug -%}
+{%- assign link_fallback = false -%}
+{%- assign link_prefix = lang_prefix -%}
+{%- if lang != default_lang -%}
+  {%- assign link_source = lang_prefix | append: link_path | append: ".md" -%}
+  {%- assign link_page = lang_pages | where: "path", link_source | first -%}
+  {%- unless link_page -%}{%- assign link_fallback = true -%}{%- assign link_prefix = "" -%}{%- endunless -%}
+{%- endif -%}
+{%- assign link_url = "/" | append: link_prefix | append: link_path | append: ".html" | relative_url -%}

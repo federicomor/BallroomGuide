@@ -1,0 +1,101 @@
+{%- comment -%} Home page, shared by every language. {%- endcomment -%}
+{%- include lang.html -%}
+{%- assign figure_count = 0 -%}
+{%- for group in site.data.dances -%}{%- assign key = group[0] -%}{%- for d in group[1] -%}
+  {%- include figures.html section=key slug=d.slug -%}
+  {%- assign figure_count = figure_count | plus: figs.size -%}
+{%- endfor -%}{%- endfor -%}
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">{{ t.home.eyebrow | escape }}</p>
+    <h1>{{ t.home.heading }}</h1>
+    <p class="lede">{{ t.home.lede }}</p>
+    <div class="search">
+      <label for="q" class="visually-hidden">{{ t.home.search }}</label>
+      <input id="q" type="search" placeholder="{{ t.home.placeholder }}" autocomplete="off">
+      <kbd>/</kbd>
+      <ul id="results" class="results" data-empty="{{ t.home.no_match }}" hidden></ul>
+    </div>
+    <dl class="stats">
+      <div><dt>{{ t.home.dances }}</dt><dd>10</dd></div>
+      <div><dt>{{ t.home.figures }}</dt><dd>{{ figure_count }}</dd></div>
+      <div><dt>{{ t.home.levels }}</dt><dd>{{ t.home.levels_range }}</dd></div>
+    </dl>
+  </div>
+  <svg class="hero-art" viewBox="0 0 400 400" aria-hidden="true">
+    <circle cx="200" cy="200" r="170" class="ring" />
+    <circle cx="200" cy="200" r="120" class="ring faint" />
+    <path class="trail" d="M70 300 C 120 180, 220 120, 330 110" />
+    <path class="trail alt" d="M90 330 C 170 260, 250 230, 320 160" />
+    <g class="feet">
+      <ellipse cx="96" cy="262" rx="11" ry="20" transform="rotate(35 96 262)" />
+      <ellipse cx="150" cy="205" rx="11" ry="20" transform="rotate(48 150 205)" />
+      <ellipse cx="215" cy="160" rx="11" ry="20" transform="rotate(62 215 160)" />
+      <ellipse cx="285" cy="128" rx="11" ry="20" transform="rotate(75 285 128)" />
+    </g>
+    <g class="feet alt">
+      <ellipse cx="130" cy="310" rx="11" ry="20" transform="rotate(50 130 310)" />
+      <ellipse cx="200" cy="262" rx="11" ry="20" transform="rotate(56 200 262)" />
+      <ellipse cx="262" cy="214" rx="11" ry="20" transform="rotate(62 262 214)" />
+    </g>
+  </svg>
+</section>
+
+{%- for group in site.data.dances %}
+{%- assign key = group[0] %}
+{%- assign s = t.sections[key] %}
+<section class="dances" id="{{ key }}">
+  <header class="section-head">
+    <h2>{{ s.name }}</h2>
+    <p>{{ s.intro }}</p>
+  </header>
+  <div class="cards">
+    {%- for d in group[1] %}
+    {%- include figures.html section=key slug=d.slug %}
+    {%- include link.html section=key slug=d.slug %}
+    <a class="card {{ key }}" href="{{ link_url }}">
+      <span class="card-time">{{ d.time }}</span>
+      <h3>{{ t.dances[d.slug].name | default: d.name }}</h3>
+      <p>{{ t.dances[d.slug].tagline | default: d.tagline }}</p>
+      <span class="card-meta">{{ figs.size }} {{ t.dance.figures_count }} · {{ d.tempo }} {{ t.dance.bars }}{% if link_fallback %} · {{ t.untranslated }}{% endif %}</span>
+    </a>
+    {%- endfor %}
+    {%- include link.html section=key slug="technique" %}
+    <a class="card technique" href="{{ link_url }}">
+      <span class="card-time">{{ t.home.basics }}</span>
+      <h3>{{ s.technique }}</h3>
+      <p>{{ s.technique_text }}</p>
+      <span class="card-meta">{{ t.home.reference }}{% if link_fallback %} · {{ t.untranslated }}{% endif %}</span>
+    </a>
+  </div>
+</section>
+{%- endfor %}
+
+<section class="glossary">
+  <header class="section-head">
+    <h2>{{ t.home.glossary_title }}</h2>
+    <p>{{ t.home.glossary_intro }}</p>
+  </header>
+  <dl class="terms">
+    {%- for term in t.glossary %}
+    <div><dt>{{ term[0] }}</dt><dd>{{ term[1] }}</dd></div>
+    {%- endfor %}
+  </dl>
+</section>
+
+<section class="contribute">
+  <h2>{{ t.home.contribute_title }}</h2>
+  <p>{{ t.home.contribute_text }}</p>
+  <a class="button" href="https://github.com/{{ site.repository }}">{{ t.home.contribute_button }}</a>
+</section>
+
+<script>
+  window.FIGURES = [
+  {%- for group in site.data.dances %}{%- assign key = group[0] %}{%- for d in group[1] %}
+  {%- include figures.html section=key slug=d.slug %}
+  {%- assign dance_label = t.dances[d.slug].name | default: d.name %}
+  {%- for p in figs %}
+    {"t": {{ p.title | default: p.name | jsonify }}, "d": {{ dance_label | jsonify }}, "u": {{ p.url | relative_url | jsonify }}},
+  {%- endfor %}{%- endfor %}{%- endfor %}
+  ];
+</script>

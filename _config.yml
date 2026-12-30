@@ -7,6 +7,10 @@ repository: BallroomGuide/BallroomGuide
 
 exclude:
   - converter
+  - translations
+  - Gemfile
+  - Gemfile.lock
+  - vendor
   - LICENSE
   - README.md
   - "latin/paso/fregolina_farol.md#farol"
@@ -16,3 +20,8 @@ defaults:
       path: ""
     values:
       layout: default
+      lang: en
+  - scope:
+      path: "it"
+    values:
+      lang: it

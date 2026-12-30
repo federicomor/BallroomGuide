@@ -103,6 +103,8 @@ a { color: var(--standard); text-underline-offset: 3px; }
 }
 .menu li a { display: block; padding: 8px 12px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: 14px; }
 .menu li a:hover { background: var(--surface-2); }
+.lang-menu ul { min-width: 140px; }
+.menu li a[aria-current] { font-weight: 600; color: var(--gold); }
 .menu li.sep { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 6px; }
 
 /* Home: hero */
